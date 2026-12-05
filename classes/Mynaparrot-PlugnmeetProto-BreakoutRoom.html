@@ -188,7 +188,7 @@
         <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">15</span>
+    <span class="phpdocumentor-element-found-in__line">14</span>
 
     </aside>
 
@@ -221,6 +221,20 @@
 </h4>
 <dl class="phpdocumentor-table-of-contents">
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
+    <a class="" href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#property_ai_agent_context">$ai_agent_context</a>
+    <span>
+                        &nbsp;: mixed            </span>
+</dt>
+<dd>Generated from protobuf field &lt;code&gt;optional string ai_agent_context = 8 [(.buf.validate.field) = {&lt;/code&gt;</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -protected">
+    <a class="" href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#property_ai_agent_joined">$ai_agent_joined</a>
+    <span>
+                        &nbsp;: mixed            </span>
+</dt>
+<dd>Generated from protobuf field &lt;code&gt;bool ai_agent_joined = 10;&lt;/code&gt;</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -protected">
     <a class="" href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#property_created">$created</a>
     <span>
                         &nbsp;: mixed            </span>
@@ -233,6 +247,13 @@
                         &nbsp;: mixed            </span>
 </dt>
 <dd>Generated from protobuf field &lt;code&gt;uint64 duration = 3;&lt;/code&gt;</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -protected">
+    <a class="" href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#property_enable_ai_agent">$enable_ai_agent</a>
+    <span>
+                        &nbsp;: mixed            </span>
+</dt>
+<dd>Generated from protobuf field &lt;code&gt;bool enable_ai_agent = 9;&lt;/code&gt;</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -protected">
     <a class="" href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#property_id">$id</a>
@@ -285,6 +306,26 @@
 <dd>Constructor.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_clearAiAgentContext">clearAiAgentContext()</a>
+    <span>
+                                &nbsp;: mixed    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getAiAgentContext">getAiAgentContext()</a>
+    <span>
+                                &nbsp;: string    </span>
+</dt>
+<dd>Generated from protobuf field &lt;code&gt;optional string ai_agent_context = 8 [(.buf.validate.field) = {&lt;/code&gt;</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getAiAgentJoined">getAiAgentJoined()</a>
+    <span>
+                                &nbsp;: bool    </span>
+</dt>
+<dd>Generated from protobuf field &lt;code&gt;bool ai_agent_joined = 10;&lt;/code&gt;</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getCreated">getCreated()</a>
     <span>
                                 &nbsp;: int|string    </span>
@@ -297,6 +338,13 @@
                                 &nbsp;: int|string    </span>
 </dt>
 <dd>Generated from protobuf field &lt;code&gt;uint64 duration = 3;&lt;/code&gt;</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getEnableAiAgent">getEnableAiAgent()</a>
+    <span>
+                                &nbsp;: bool    </span>
+</dt>
+<dd>Generated from protobuf field &lt;code&gt;bool enable_ai_agent = 9;&lt;/code&gt;</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getId">getId()</a>
@@ -329,9 +377,29 @@
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getUsers">getUsers()</a>
     <span>
-                                &nbsp;: <abbr title="\Google\Protobuf\RepeatedField">RepeatedField</abbr>&lt;string|int, <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoomUser.html"><abbr title="\Mynaparrot\PlugnmeetProto\BreakoutRoomUser">BreakoutRoomUser</abbr></a>&gt;    </span>
+                                &nbsp;: <abbr title="\Google\Protobuf\Internal\RepeatedField">RepeatedField</abbr>    </span>
 </dt>
 <dd>Generated from protobuf field &lt;code&gt;repeated .plugnmeet.BreakoutRoomUser users = 6;&lt;/code&gt;</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_hasAiAgentContext">hasAiAgentContext()</a>
+    <span>
+                                &nbsp;: mixed    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_setAiAgentContext">setAiAgentContext()</a>
+    <span>
+                                &nbsp;: $this    </span>
+</dt>
+<dd>Generated from protobuf field &lt;code&gt;optional string ai_agent_context = 8 [(.buf.validate.field) = {&lt;/code&gt;</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_setAiAgentJoined">setAiAgentJoined()</a>
+    <span>
+                                &nbsp;: $this    </span>
+</dt>
+<dd>Generated from protobuf field &lt;code&gt;bool ai_agent_joined = 10;&lt;/code&gt;</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_setCreated">setCreated()</a>
@@ -346,6 +414,13 @@
                                 &nbsp;: $this    </span>
 </dt>
 <dd>Generated from protobuf field &lt;code&gt;uint64 duration = 3;&lt;/code&gt;</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_setEnableAiAgent">setEnableAiAgent()</a>
+    <span>
+                                &nbsp;: $this    </span>
+</dt>
+<dd>Generated from protobuf field &lt;code&gt;bool enable_ai_agent = 9;&lt;/code&gt;</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_setId">setId()</a>
@@ -402,6 +477,82 @@
             -protected
                                                                     "
 >
+    <h4 class="phpdocumentor-element__name" id="property_ai_agent_context">
+        $ai_agent_context
+        <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#property_ai_agent_context" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">47</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Generated from protobuf field &lt;code&gt;optional string ai_agent_context = 8 [(.buf.validate.field) = {&lt;/code&gt;</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">mixed</span>
+    <span class="phpdocumentor-signature__name">$ai_agent_context</span>
+     = <span class="phpdocumentor-signature__default-value">null</span></code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -protected
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_ai_agent_joined">
+        $ai_agent_joined
+        <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#property_ai_agent_joined" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">55</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Generated from protobuf field &lt;code&gt;bool ai_agent_joined = 10;&lt;/code&gt;</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">mixed</span>
+    <span class="phpdocumentor-signature__name">$ai_agent_joined</span>
+     = <span class="phpdocumentor-signature__default-value">false</span></code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -protected
+                                                                    "
+>
     <h4 class="phpdocumentor-element__name" id="property_created">
         $created
         <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#property_created" class="headerlink"><i class="fas fa-link"></i></a>
@@ -412,7 +563,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">36</span>
+    <span class="phpdocumentor-element-found-in__line">35</span>
 
     </aside>
 
@@ -450,7 +601,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">28</span>
+    <span class="phpdocumentor-element-found-in__line">27</span>
 
     </aside>
 
@@ -478,6 +629,44 @@
             -protected
                                                                     "
 >
+    <h4 class="phpdocumentor-element__name" id="property_enable_ai_agent">
+        $enable_ai_agent
+        <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#property_enable_ai_agent" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">51</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Generated from protobuf field &lt;code&gt;bool enable_ai_agent = 9;&lt;/code&gt;</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">protected</span>
+            <span class="phpdocumentor-signature__type">mixed</span>
+    <span class="phpdocumentor-signature__name">$enable_ai_agent</span>
+     = <span class="phpdocumentor-signature__default-value">false</span></code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -protected
+                                                                    "
+>
     <h4 class="phpdocumentor-element__name" id="property_id">
         $id
         <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#property_id" class="headerlink"><i class="fas fa-link"></i></a>
@@ -488,7 +677,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">20</span>
+    <span class="phpdocumentor-element-found-in__line">19</span>
 
     </aside>
 
@@ -526,7 +715,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">44</span>
+    <span class="phpdocumentor-element-found-in__line">43</span>
 
     </aside>
 
@@ -564,7 +753,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">32</span>
+    <span class="phpdocumentor-element-found-in__line">31</span>
 
     </aside>
 
@@ -602,7 +791,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">24</span>
+    <span class="phpdocumentor-element-found-in__line">23</span>
 
     </aside>
 
@@ -640,7 +829,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">40</span>
+    <span class="phpdocumentor-element-found-in__line">39</span>
 
     </aside>
 
@@ -683,7 +872,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">61</span>
+    <span class="phpdocumentor-element-found-in__line">75</span>
 
     </aside>
 
@@ -711,8 +900,11 @@ Optional. Data for populating the Message object.</p>
 @type int|string $duration
 @type bool $started
 @type int|string $created
-@type \Mynaparrot\PlugnmeetProto\BreakoutRoomUser[] $users
+@type array&lt;\Mynaparrot\PlugnmeetProto\BreakoutRoomUser&gt;|\Google\Protobuf\Internal\RepeatedField $users
 @type string $room_sid
+@type string $ai_agent_context
+@type bool $enable_ai_agent
+@type bool $ai_agent_joined
 </code></pre>
 <p>}</p>
 </section>
@@ -732,6 +924,118 @@ Optional. Data for populating the Message object.</p>
             -public
                                                         "
 >
+    <h4 class="phpdocumentor-element__name" id="method_clearAiAgentContext">
+        clearAiAgentContext()
+        <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_clearAiAgentContext" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">248</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">clearAiAgentContext</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+    
+    
+
+        
+    
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_getAiAgentContext">
+        getAiAgentContext()
+        <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getAiAgentContext" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">238</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Generated from protobuf field &lt;code&gt;optional string ai_agent_context = 8 [(.buf.validate.field) = {&lt;/code&gt;</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">getAiAgentContext</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+    
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">string</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_getAiAgentJoined">
+        getAiAgentJoined()
+        <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getAiAgentJoined" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">292</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Generated from protobuf field &lt;code&gt;bool ai_agent_joined = 10;&lt;/code&gt;</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">getAiAgentJoined</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+    
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">bool</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
     <h4 class="phpdocumentor-element__name" id="method_getCreated">
         getCreated()
         <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getCreated" class="headerlink"><i class="fas fa-link"></i></a>
@@ -740,7 +1044,7 @@ Optional. Data for populating the Message object.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">157</span>
+    <span class="phpdocumentor-element-found-in__line">172</span>
 
     </aside>
 
@@ -779,7 +1083,7 @@ Optional. Data for populating the Message object.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">114</span>
+    <span class="phpdocumentor-element-found-in__line">128</span>
 
     </aside>
 
@@ -810,6 +1114,45 @@ Optional. Data for populating the Message object.</p>
             -public
                                                         "
 >
+    <h4 class="phpdocumentor-element__name" id="method_getEnableAiAgent">
+        getEnableAiAgent()
+        <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getEnableAiAgent" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">270</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Generated from protobuf field &lt;code&gt;bool enable_ai_agent = 9;&lt;/code&gt;</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">getEnableAiAgent</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+    
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">bool</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
     <h4 class="phpdocumentor-element__name" id="method_getId">
         getId()
         <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getId" class="headerlink"><i class="fas fa-link"></i></a>
@@ -818,7 +1161,7 @@ Optional. Data for populating the Message object.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">70</span>
+    <span class="phpdocumentor-element-found-in__line">84</span>
 
     </aside>
 
@@ -857,7 +1200,7 @@ Optional. Data for populating the Message object.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">201</span>
+    <span class="phpdocumentor-element-found-in__line">216</span>
 
     </aside>
 
@@ -896,7 +1239,7 @@ Optional. Data for populating the Message object.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">136</span>
+    <span class="phpdocumentor-element-found-in__line">150</span>
 
     </aside>
 
@@ -935,7 +1278,7 @@ Optional. Data for populating the Message object.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">92</span>
+    <span class="phpdocumentor-element-found-in__line">106</span>
 
     </aside>
 
@@ -974,7 +1317,7 @@ Optional. Data for populating the Message object.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">179</span>
+    <span class="phpdocumentor-element-found-in__line">194</span>
 
     </aside>
 
@@ -982,7 +1325,7 @@ Optional. Data for populating the Message object.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">getUsers</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><abbr title="\Google\Protobuf\RepeatedField">RepeatedField</abbr>&lt;string|int, <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoomUser.html"><abbr title="\Mynaparrot\PlugnmeetProto\BreakoutRoomUser">BreakoutRoomUser</abbr></a>&gt;</span></code>
+                    <span class="phpdocumentor-signature__name">getUsers</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><abbr title="\Google\Protobuf\Internal\RepeatedField">RepeatedField</abbr></span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -995,7 +1338,139 @@ Optional. Data for populating the Message object.</p>
     
             <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type"><abbr title="\Google\Protobuf\RepeatedField">RepeatedField</abbr>&lt;string|int, <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoomUser.html"><abbr title="\Mynaparrot\PlugnmeetProto\BreakoutRoomUser">BreakoutRoomUser</abbr></a>&gt;</span>
+        <span class="phpdocumentor-signature__response_type"><abbr title="\Google\Protobuf\Internal\RepeatedField">RepeatedField</abbr></span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_hasAiAgentContext">
+        hasAiAgentContext()
+        <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_hasAiAgentContext" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">243</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">hasAiAgentContext</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+    
+    
+
+        
+    
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_setAiAgentContext">
+        setAiAgentContext()
+        <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_setAiAgentContext" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">258</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Generated from protobuf field &lt;code&gt;optional string ai_agent_context = 8 [(.buf.validate.field) = {&lt;/code&gt;</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">setAiAgentContext</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$var</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$var</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">$this</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_setAiAgentJoined">
+        setAiAgentJoined()
+        <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_setAiAgentJoined" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">302</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Generated from protobuf field &lt;code&gt;bool ai_agent_joined = 10;&lt;/code&gt;</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">setAiAgentJoined</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$var</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$var</span>
+                : <span class="phpdocumentor-argument-list__argument__type">bool</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">$this</span>
             </section>
 
 </article>
@@ -1013,7 +1488,7 @@ Optional. Data for populating the Message object.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">167</span>
+    <span class="phpdocumentor-element-found-in__line">182</span>
 
     </aside>
 
@@ -1062,7 +1537,7 @@ Optional. Data for populating the Message object.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">124</span>
+    <span class="phpdocumentor-element-found-in__line">138</span>
 
     </aside>
 
@@ -1103,6 +1578,55 @@ Optional. Data for populating the Message object.</p>
             -public
                                                         "
 >
+    <h4 class="phpdocumentor-element__name" id="method_setEnableAiAgent">
+        setEnableAiAgent()
+        <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_setEnableAiAgent" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">280</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Generated from protobuf field &lt;code&gt;bool enable_ai_agent = 9;&lt;/code&gt;</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">setEnableAiAgent</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$var</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$var</span>
+                : <span class="phpdocumentor-argument-list__argument__type">bool</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">$this</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
     <h4 class="phpdocumentor-element__name" id="method_setId">
         setId()
         <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_setId" class="headerlink"><i class="fas fa-link"></i></a>
@@ -1111,7 +1635,7 @@ Optional. Data for populating the Message object.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">80</span>
+    <span class="phpdocumentor-element-found-in__line">94</span>
 
     </aside>
 
@@ -1160,7 +1684,7 @@ Optional. Data for populating the Message object.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">211</span>
+    <span class="phpdocumentor-element-found-in__line">226</span>
 
     </aside>
 
@@ -1209,7 +1733,7 @@ Optional. Data for populating the Message object.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">146</span>
+    <span class="phpdocumentor-element-found-in__line">160</span>
 
     </aside>
 
@@ -1258,7 +1782,7 @@ Optional. Data for populating the Message object.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">102</span>
+    <span class="phpdocumentor-element-found-in__line">116</span>
 
     </aside>
 
@@ -1307,7 +1831,7 @@ Optional. Data for populating the Message object.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php"><a href="files/src-gen-mynaparrot-plugnmeetproto-breakoutroom.html"><abbr title="src/gen/Mynaparrot/PlugnmeetProto/BreakoutRoom.php">BreakoutRoom.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">189</span>
+    <span class="phpdocumentor-element-found-in__line">204</span>
 
     </aside>
 
@@ -1315,7 +1839,7 @@ Optional. Data for populating the Message object.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">setUsers</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">array&lt;string|int, <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoomUser.html"><abbr title="\Mynaparrot\PlugnmeetProto\BreakoutRoomUser">BreakoutRoomUser</abbr></a>&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$var</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
+                    <span class="phpdocumentor-signature__name">setUsers</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">array&lt;string|int, <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoomUser.html"><abbr title="\Mynaparrot\PlugnmeetProto\BreakoutRoomUser">BreakoutRoomUser</abbr></a>&gt;|<abbr title="\Google\Protobuf\Internal\RepeatedField">RepeatedField</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$var</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">$this</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -1325,7 +1849,7 @@ Optional. Data for populating the Message object.</p>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
                 <span class="phpdocumentor-argument-list__argument__name">$var</span>
-                : <span class="phpdocumentor-argument-list__argument__type">array&lt;string|int, <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoomUser.html"><abbr title="\Mynaparrot\PlugnmeetProto\BreakoutRoomUser">BreakoutRoomUser</abbr></a>&gt;</span>
+                : <span class="phpdocumentor-argument-list__argument__type">array&lt;string|int, <a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoomUser.html"><abbr title="\Mynaparrot\PlugnmeetProto\BreakoutRoomUser">BreakoutRoomUser</abbr></a>&gt;|<abbr title="\Google\Protobuf\Internal\RepeatedField">RepeatedField</abbr></span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -1364,8 +1888,11 @@ Optional. Data for populating the Message object.</p>
                             <li class="phpdocumentor-on-this-page-section__title">Properties</li>
                 <li>
                     <ul class="phpdocumentor-list -clean">
+                                                    <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#property_ai_agent_context">$ai_agent_context</a></li>
+                                                    <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#property_ai_agent_joined">$ai_agent_joined</a></li>
                                                     <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#property_created">$created</a></li>
                                                     <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#property_duration">$duration</a></li>
+                                                    <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#property_enable_ai_agent">$enable_ai_agent</a></li>
                                                     <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#property_id">$id</a></li>
                                                     <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#property_room_sid">$room_sid</a></li>
                                                     <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#property_started">$started</a></li>
@@ -1378,15 +1905,23 @@ Optional. Data for populating the Message object.</p>
             <li>
                 <ul class="phpdocumentor-list -clean">
                                             <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method___construct">__construct()</a></li>
+                                            <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_clearAiAgentContext">clearAiAgentContext()</a></li>
+                                            <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getAiAgentContext">getAiAgentContext()</a></li>
+                                            <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getAiAgentJoined">getAiAgentJoined()</a></li>
                                             <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getCreated">getCreated()</a></li>
                                             <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getDuration">getDuration()</a></li>
+                                            <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getEnableAiAgent">getEnableAiAgent()</a></li>
                                             <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getId">getId()</a></li>
                                             <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getRoomSid">getRoomSid()</a></li>
                                             <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getStarted">getStarted()</a></li>
                                             <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getTitle">getTitle()</a></li>
                                             <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getUsers">getUsers()</a></li>
+                                            <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_hasAiAgentContext">hasAiAgentContext()</a></li>
+                                            <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_setAiAgentContext">setAiAgentContext()</a></li>
+                                            <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_setAiAgentJoined">setAiAgentJoined()</a></li>
                                             <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_setCreated">setCreated()</a></li>
                                             <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_setDuration">setDuration()</a></li>
+                                            <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_setEnableAiAgent">setEnableAiAgent()</a></li>
                                             <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_setId">setId()</a></li>
                                             <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_setRoomSid">setRoomSid()</a></li>
                                             <li class=""><a href="classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_setStarted">setStarted()</a></li>
