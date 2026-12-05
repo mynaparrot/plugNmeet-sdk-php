@@ -34066,6 +34066,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Mynaparrot-Plugnmeet-PlugNmeet.html#method_sendUploadFileRequest"
         },                {
+            "fqsen": "\\Mynaparrot\\Plugnmeet\\PlugNmeet\u003A\u003AsetFailure\u0028\u0029",
+            "name": "setFailure",
+            "summary": "Applies\u0020a\u0020failed\u0020request\u0020response\u0020to\u0020a\u0020protobuf\u0020response\u0020object.",
+            "url": "classes/Mynaparrot-Plugnmeet-PlugNmeet.html#method_setFailure"
+        },                {
             "fqsen": "\\Mynaparrot\\Plugnmeet\\PlugNmeet\u003A\u003AhandleException\u0028\u0029",
             "name": "handleException",
             "summary": "Extracts\u0020a\u0020meaningful\u0020error\u0020response\u0020from\u0020a\u0020Exception.",
