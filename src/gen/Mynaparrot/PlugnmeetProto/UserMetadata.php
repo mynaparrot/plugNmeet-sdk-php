@@ -64,7 +64,7 @@ class UserMetadata extends \Google\Protobuf\Internal\Message
      */
     protected $ex_user_id = null;
     /**
-     * Generated from protobuf field <code>optional string previous_session_context = 12 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>optional string previous_session_context = 12;</code>
      */
     protected $previous_session_context = null;
     /**
@@ -429,7 +429,7 @@ class UserMetadata extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Generated from protobuf field <code>optional string previous_session_context = 12 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>optional string previous_session_context = 12;</code>
      * @return string
      */
     public function getPreviousSessionContext()
@@ -448,7 +448,7 @@ class UserMetadata extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Generated from protobuf field <code>optional string previous_session_context = 12 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>optional string previous_session_context = 12;</code>
      * @param string $var
      * @return $this
      */

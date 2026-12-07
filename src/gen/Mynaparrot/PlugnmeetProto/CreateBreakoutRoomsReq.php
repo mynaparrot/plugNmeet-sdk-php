@@ -58,7 +58,7 @@ class CreateBreakoutRoomsReq extends \Google\Protobuf\Internal\Message
      */
     protected $enable_ai_agent = false;
     /**
-     * Generated from protobuf field <code>optional string ai_agent_context = 13 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>optional string ai_agent_context = 13;</code>
      */
     protected $ai_agent_context = null;
 
@@ -360,7 +360,7 @@ class CreateBreakoutRoomsReq extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Generated from protobuf field <code>optional string ai_agent_context = 13 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>optional string ai_agent_context = 13;</code>
      * @return string
      */
     public function getAiAgentContext()
@@ -379,7 +379,7 @@ class CreateBreakoutRoomsReq extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Generated from protobuf field <code>optional string ai_agent_context = 13 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>optional string ai_agent_context = 13;</code>
      * @param string $var
      * @return $this
      */

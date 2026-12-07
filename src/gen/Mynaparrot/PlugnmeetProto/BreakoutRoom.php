@@ -42,7 +42,7 @@ class BreakoutRoom extends \Google\Protobuf\Internal\Message
      */
     protected $room_sid = '';
     /**
-     * Generated from protobuf field <code>optional string ai_agent_context = 8 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>optional string ai_agent_context = 8;</code>
      */
     protected $ai_agent_context = null;
     /**
@@ -232,7 +232,7 @@ class BreakoutRoom extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Generated from protobuf field <code>optional string ai_agent_context = 8 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>optional string ai_agent_context = 8;</code>
      * @return string
      */
     public function getAiAgentContext()
@@ -251,7 +251,7 @@ class BreakoutRoom extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Generated from protobuf field <code>optional string ai_agent_context = 8 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>optional string ai_agent_context = 8;</code>
      * @param string $var
      * @return $this
      */

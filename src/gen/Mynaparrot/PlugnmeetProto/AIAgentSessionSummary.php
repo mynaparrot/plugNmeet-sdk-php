@@ -79,6 +79,10 @@ class AIAgentSessionSummary extends \Google\Protobuf\Internal\Message
      * Generated from protobuf field <code>optional .plugnmeet.AIAgentSummarySpeechEvaluation speech_evaluation = 13;</code>
      */
     protected $speech_evaluation = null;
+    /**
+     * Generated from protobuf field <code>optional string transcript_artifact_id = 14;</code>
+     */
+    protected $transcript_artifact_id = null;
 
     /**
      * Constructor.
@@ -106,6 +110,7 @@ class AIAgentSessionSummary extends \Google\Protobuf\Internal\Message
      *     @type \Mynaparrot\PlugnmeetProto\AIAgentSummarySpeechEvaluation $speech_evaluation
      *           Optional pronunciation and speech evaluation scorecard populated when
      *           evaluate_speech ran during the session (omitted for non-speech-eval sessions).
+     *     @type string $transcript_artifact_id
      * }
      */
     public function __construct($data = NULL) {
@@ -499,6 +504,38 @@ class AIAgentSessionSummary extends \Google\Protobuf\Internal\Message
     {
         GPBUtil::checkMessage($var, \Mynaparrot\PlugnmeetProto\AIAgentSummarySpeechEvaluation::class);
         $this->speech_evaluation = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string transcript_artifact_id = 14;</code>
+     * @return string
+     */
+    public function getTranscriptArtifactId()
+    {
+        return isset($this->transcript_artifact_id) ? $this->transcript_artifact_id : '';
+    }
+
+    public function hasTranscriptArtifactId()
+    {
+        return isset($this->transcript_artifact_id);
+    }
+
+    public function clearTranscriptArtifactId()
+    {
+        unset($this->transcript_artifact_id);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string transcript_artifact_id = 14;</code>
+     * @param string $var
+     * @return $this
+     */
+    public function setTranscriptArtifactId($var)
+    {
+        GPBUtil::checkString($var, True);
+        $this->transcript_artifact_id = $var;
 
         return $this;
     }

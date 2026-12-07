@@ -14,19 +14,55 @@ use Google\Protobuf\Internal\GPBUtil;
 class AIAgentSummaryContinuation extends \Google\Protobuf\Internal\Message
 {
     /**
-     * Generated from protobuf field <code>string next_session_focus = 1;</code>
+     * Generated from protobuf field <code>repeated string what_was_covered = 1;</code>
      */
-    protected $next_session_focus = '';
+    private $what_was_covered;
     /**
-     * Generated from protobuf field <code>string recommended_warm_up = 2;</code>
+     * Generated from protobuf field <code>repeated .plugnmeet.AIAgentSummaryActivity completed_activities = 2;</code>
      */
-    protected $recommended_warm_up = '';
+    private $completed_activities;
     /**
-     * Generated from protobuf field <code>repeated string unfinished_subtopics = 3;</code>
+     * Generated from protobuf field <code>string last_completed_activity = 3;</code>
+     */
+    protected $last_completed_activity = '';
+    /**
+     * Generated from protobuf field <code>string active_activity_at_stop = 4;</code>
+     */
+    protected $active_activity_at_stop = '';
+    /**
+     * Generated from protobuf field <code>string exact_stopping_point = 5;</code>
+     */
+    protected $exact_stopping_point = '';
+    /**
+     * Generated from protobuf field <code>repeated string open_questions_or_loops = 6;</code>
+     */
+    private $open_questions_or_loops;
+    /**
+     * Generated from protobuf field <code>repeated string unfinished_subtopics = 7;</code>
      */
     private $unfinished_subtopics;
     /**
-     * Generated from protobuf field <code>string previous_session_context_prompt = 4;</code>
+     * Generated from protobuf field <code>string next_session_focus = 8;</code>
+     */
+    protected $next_session_focus = '';
+    /**
+     * Generated from protobuf field <code>string recommended_warm_up = 9;</code>
+     */
+    protected $recommended_warm_up = '';
+    /**
+     * Generated from protobuf field <code>string next_concrete_action = 10;</code>
+     */
+    protected $next_concrete_action = '';
+    /**
+     * Generated from protobuf field <code>repeated string next_step_success_criteria = 11;</code>
+     */
+    private $next_step_success_criteria;
+    /**
+     * Generated from protobuf field <code>repeated .plugnmeet.AIAgentSummaryNextStep next_session_plan = 12;</code>
+     */
+    private $next_session_plan;
+    /**
+     * Generated from protobuf field <code>string previous_session_context_prompt = 13;</code>
      */
     protected $previous_session_context_prompt = '';
 
@@ -36,9 +72,18 @@ class AIAgentSummaryContinuation extends \Google\Protobuf\Internal\Message
      * @param array $data {
      *     Optional. Data for populating the Message object.
      *
+     *     @type array<string>|\Google\Protobuf\Internal\RepeatedField $what_was_covered
+     *     @type array<\Mynaparrot\PlugnmeetProto\AIAgentSummaryActivity>|\Google\Protobuf\Internal\RepeatedField $completed_activities
+     *     @type string $last_completed_activity
+     *     @type string $active_activity_at_stop
+     *     @type string $exact_stopping_point
+     *     @type array<string>|\Google\Protobuf\Internal\RepeatedField $open_questions_or_loops
+     *     @type array<string>|\Google\Protobuf\Internal\RepeatedField $unfinished_subtopics
      *     @type string $next_session_focus
      *     @type string $recommended_warm_up
-     *     @type array<string>|\Google\Protobuf\Internal\RepeatedField $unfinished_subtopics
+     *     @type string $next_concrete_action
+     *     @type array<string>|\Google\Protobuf\Internal\RepeatedField $next_step_success_criteria
+     *     @type array<\Mynaparrot\PlugnmeetProto\AIAgentSummaryNextStep>|\Google\Protobuf\Internal\RepeatedField $next_session_plan
      *     @type string $previous_session_context_prompt
      * }
      */
@@ -48,51 +93,139 @@ class AIAgentSummaryContinuation extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Generated from protobuf field <code>string next_session_focus = 1;</code>
-     * @return string
+     * Generated from protobuf field <code>repeated string what_was_covered = 1;</code>
+     * @return \Google\Protobuf\Internal\RepeatedField
      */
-    public function getNextSessionFocus()
+    public function getWhatWasCovered()
     {
-        return $this->next_session_focus;
+        return $this->what_was_covered;
     }
 
     /**
-     * Generated from protobuf field <code>string next_session_focus = 1;</code>
-     * @param string $var
+     * Generated from protobuf field <code>repeated string what_was_covered = 1;</code>
+     * @param array<string>|\Google\Protobuf\Internal\RepeatedField $var
      * @return $this
      */
-    public function setNextSessionFocus($var)
+    public function setWhatWasCovered($var)
     {
-        GPBUtil::checkString($var, True);
-        $this->next_session_focus = $var;
+        $arr = GPBUtil::checkRepeatedField($var, \Google\Protobuf\Internal\GPBType::STRING);
+        $this->what_was_covered = $arr;
 
         return $this;
     }
 
     /**
-     * Generated from protobuf field <code>string recommended_warm_up = 2;</code>
-     * @return string
+     * Generated from protobuf field <code>repeated .plugnmeet.AIAgentSummaryActivity completed_activities = 2;</code>
+     * @return \Google\Protobuf\Internal\RepeatedField
      */
-    public function getRecommendedWarmUp()
+    public function getCompletedActivities()
     {
-        return $this->recommended_warm_up;
+        return $this->completed_activities;
     }
 
     /**
-     * Generated from protobuf field <code>string recommended_warm_up = 2;</code>
-     * @param string $var
+     * Generated from protobuf field <code>repeated .plugnmeet.AIAgentSummaryActivity completed_activities = 2;</code>
+     * @param array<\Mynaparrot\PlugnmeetProto\AIAgentSummaryActivity>|\Google\Protobuf\Internal\RepeatedField $var
      * @return $this
      */
-    public function setRecommendedWarmUp($var)
+    public function setCompletedActivities($var)
     {
-        GPBUtil::checkString($var, True);
-        $this->recommended_warm_up = $var;
+        $arr = GPBUtil::checkRepeatedField($var, \Google\Protobuf\Internal\GPBType::MESSAGE, \Mynaparrot\PlugnmeetProto\AIAgentSummaryActivity::class);
+        $this->completed_activities = $arr;
 
         return $this;
     }
 
     /**
-     * Generated from protobuf field <code>repeated string unfinished_subtopics = 3;</code>
+     * Generated from protobuf field <code>string last_completed_activity = 3;</code>
+     * @return string
+     */
+    public function getLastCompletedActivity()
+    {
+        return $this->last_completed_activity;
+    }
+
+    /**
+     * Generated from protobuf field <code>string last_completed_activity = 3;</code>
+     * @param string $var
+     * @return $this
+     */
+    public function setLastCompletedActivity($var)
+    {
+        GPBUtil::checkString($var, True);
+        $this->last_completed_activity = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>string active_activity_at_stop = 4;</code>
+     * @return string
+     */
+    public function getActiveActivityAtStop()
+    {
+        return $this->active_activity_at_stop;
+    }
+
+    /**
+     * Generated from protobuf field <code>string active_activity_at_stop = 4;</code>
+     * @param string $var
+     * @return $this
+     */
+    public function setActiveActivityAtStop($var)
+    {
+        GPBUtil::checkString($var, True);
+        $this->active_activity_at_stop = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>string exact_stopping_point = 5;</code>
+     * @return string
+     */
+    public function getExactStoppingPoint()
+    {
+        return $this->exact_stopping_point;
+    }
+
+    /**
+     * Generated from protobuf field <code>string exact_stopping_point = 5;</code>
+     * @param string $var
+     * @return $this
+     */
+    public function setExactStoppingPoint($var)
+    {
+        GPBUtil::checkString($var, True);
+        $this->exact_stopping_point = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated string open_questions_or_loops = 6;</code>
+     * @return \Google\Protobuf\Internal\RepeatedField
+     */
+    public function getOpenQuestionsOrLoops()
+    {
+        return $this->open_questions_or_loops;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated string open_questions_or_loops = 6;</code>
+     * @param array<string>|\Google\Protobuf\Internal\RepeatedField $var
+     * @return $this
+     */
+    public function setOpenQuestionsOrLoops($var)
+    {
+        $arr = GPBUtil::checkRepeatedField($var, \Google\Protobuf\Internal\GPBType::STRING);
+        $this->open_questions_or_loops = $arr;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated string unfinished_subtopics = 7;</code>
      * @return \Google\Protobuf\Internal\RepeatedField
      */
     public function getUnfinishedSubtopics()
@@ -101,7 +234,7 @@ class AIAgentSummaryContinuation extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Generated from protobuf field <code>repeated string unfinished_subtopics = 3;</code>
+     * Generated from protobuf field <code>repeated string unfinished_subtopics = 7;</code>
      * @param array<string>|\Google\Protobuf\Internal\RepeatedField $var
      * @return $this
      */
@@ -114,7 +247,117 @@ class AIAgentSummaryContinuation extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Generated from protobuf field <code>string previous_session_context_prompt = 4;</code>
+     * Generated from protobuf field <code>string next_session_focus = 8;</code>
+     * @return string
+     */
+    public function getNextSessionFocus()
+    {
+        return $this->next_session_focus;
+    }
+
+    /**
+     * Generated from protobuf field <code>string next_session_focus = 8;</code>
+     * @param string $var
+     * @return $this
+     */
+    public function setNextSessionFocus($var)
+    {
+        GPBUtil::checkString($var, True);
+        $this->next_session_focus = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>string recommended_warm_up = 9;</code>
+     * @return string
+     */
+    public function getRecommendedWarmUp()
+    {
+        return $this->recommended_warm_up;
+    }
+
+    /**
+     * Generated from protobuf field <code>string recommended_warm_up = 9;</code>
+     * @param string $var
+     * @return $this
+     */
+    public function setRecommendedWarmUp($var)
+    {
+        GPBUtil::checkString($var, True);
+        $this->recommended_warm_up = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>string next_concrete_action = 10;</code>
+     * @return string
+     */
+    public function getNextConcreteAction()
+    {
+        return $this->next_concrete_action;
+    }
+
+    /**
+     * Generated from protobuf field <code>string next_concrete_action = 10;</code>
+     * @param string $var
+     * @return $this
+     */
+    public function setNextConcreteAction($var)
+    {
+        GPBUtil::checkString($var, True);
+        $this->next_concrete_action = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated string next_step_success_criteria = 11;</code>
+     * @return \Google\Protobuf\Internal\RepeatedField
+     */
+    public function getNextStepSuccessCriteria()
+    {
+        return $this->next_step_success_criteria;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated string next_step_success_criteria = 11;</code>
+     * @param array<string>|\Google\Protobuf\Internal\RepeatedField $var
+     * @return $this
+     */
+    public function setNextStepSuccessCriteria($var)
+    {
+        $arr = GPBUtil::checkRepeatedField($var, \Google\Protobuf\Internal\GPBType::STRING);
+        $this->next_step_success_criteria = $arr;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated .plugnmeet.AIAgentSummaryNextStep next_session_plan = 12;</code>
+     * @return \Google\Protobuf\Internal\RepeatedField
+     */
+    public function getNextSessionPlan()
+    {
+        return $this->next_session_plan;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated .plugnmeet.AIAgentSummaryNextStep next_session_plan = 12;</code>
+     * @param array<\Mynaparrot\PlugnmeetProto\AIAgentSummaryNextStep>|\Google\Protobuf\Internal\RepeatedField $var
+     * @return $this
+     */
+    public function setNextSessionPlan($var)
+    {
+        $arr = GPBUtil::checkRepeatedField($var, \Google\Protobuf\Internal\GPBType::MESSAGE, \Mynaparrot\PlugnmeetProto\AIAgentSummaryNextStep::class);
+        $this->next_session_plan = $arr;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>string previous_session_context_prompt = 13;</code>
      * @return string
      */
     public function getPreviousSessionContextPrompt()
@@ -123,7 +366,7 @@ class AIAgentSummaryContinuation extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Generated from protobuf field <code>string previous_session_context_prompt = 4;</code>
+     * Generated from protobuf field <code>string previous_session_context_prompt = 13;</code>
      * @param string $var
      * @return $this
      */
