@@ -9096,6 +9096,26 @@ Search.appendIndex(
             "summary": "Optional\u0020pronunciation\u0020and\u0020speech\u0020evaluation\u0020scorecard\u0020populated\u0020when\nevaluate_speech\u0020ran\u0020during\u0020the\u0020session\u0020\u0028omitted\u0020for\u0020non\u002Dspeech\u002Deval\u0020sessions\u0029.",
             "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSessionSummary.html#method_setSpeechEvaluation"
         },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSessionSummary\u003A\u003AgetTranscriptArtifactId\u0028\u0029",
+            "name": "getTranscriptArtifactId",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020transcript_artifact_id\u0020\u003D\u002014\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSessionSummary.html#method_getTranscriptArtifactId"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSessionSummary\u003A\u003AhasTranscriptArtifactId\u0028\u0029",
+            "name": "hasTranscriptArtifactId",
+            "summary": "",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSessionSummary.html#method_hasTranscriptArtifactId"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSessionSummary\u003A\u003AclearTranscriptArtifactId\u0028\u0029",
+            "name": "clearTranscriptArtifactId",
+            "summary": "",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSessionSummary.html#method_clearTranscriptArtifactId"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSessionSummary\u003A\u003AsetTranscriptArtifactId\u0028\u0029",
+            "name": "setTranscriptArtifactId",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020transcript_artifact_id\u0020\u003D\u002014\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSessionSummary.html#method_setTranscriptArtifactId"
+        },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSessionSummary\u003A\u003A\u0024summary_source",
             "name": "summary_source",
             "summary": "summary_source\u0020is\u0020\u0022llm\u0022\u0020when\u0020a\u0020model\u0020refined\u0020the\u0020summary,\u0020\u0022local_fallback\u0022\nwhen\u0020it\u0020was\u0020derived\u0020from\u0020telemetry\u0020only.",
@@ -9160,6 +9180,11 @@ Search.appendIndex(
             "name": "speech_evaluation",
             "summary": "Optional\u0020pronunciation\u0020and\u0020speech\u0020evaluation\u0020scorecard\u0020populated\u0020when\nevaluate_speech\u0020ran\u0020during\u0020the\u0020session\u0020\u0028omitted\u0020for\u0020non\u002Dspeech\u002Deval\u0020sessions\u0029.",
             "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSessionSummary.html#property_speech_evaluation"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSessionSummary\u003A\u003A\u0024transcript_artifact_id",
+            "name": "transcript_artifact_id",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020transcript_artifact_id\u0020\u003D\u002014\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSessionSummary.html#property_transcript_artifact_id"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentStartReq",
             "name": "AIAgentStartReq",
@@ -9476,6 +9501,91 @@ Search.appendIndex(
             "summary": "e.g.\u0020\u0022host_stopped\u0022",
             "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentStopReq.html#property_reason"
         },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryActivity",
+            "name": "AIAgentSummaryActivity",
+            "summary": "Generated\u0020from\u0020protobuf\u0020message\u0020\u003Ccode\u003Eplugnmeet.AIAgentSummaryActivity\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryActivity.html"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryActivity\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "Constructor.",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryActivity.html#method___construct"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryActivity\u003A\u003AgetTitle\u0028\u0029",
+            "name": "getTitle",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020title\u0020\u003D\u00201\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryActivity.html#method_getTitle"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryActivity\u003A\u003AsetTitle\u0028\u0029",
+            "name": "setTitle",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020title\u0020\u003D\u00201\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryActivity.html#method_setTitle"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryActivity\u003A\u003AgetSurface\u0028\u0029",
+            "name": "getSurface",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020surface\u0020\u003D\u00202\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryActivity.html#method_getSurface"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryActivity\u003A\u003AsetSurface\u0028\u0029",
+            "name": "setSurface",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020surface\u0020\u003D\u00202\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryActivity.html#method_setSurface"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryActivity\u003A\u003AgetWhatAgentDid\u0028\u0029",
+            "name": "getWhatAgentDid",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020what_agent_did\u0020\u003D\u00203\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryActivity.html#method_getWhatAgentDid"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryActivity\u003A\u003AsetWhatAgentDid\u0028\u0029",
+            "name": "setWhatAgentDid",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020what_agent_did\u0020\u003D\u00203\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryActivity.html#method_setWhatAgentDid"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryActivity\u003A\u003AgetWhatParticipantDid\u0028\u0029",
+            "name": "getWhatParticipantDid",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020what_participant_did\u0020\u003D\u00204\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryActivity.html#method_getWhatParticipantDid"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryActivity\u003A\u003AsetWhatParticipantDid\u0028\u0029",
+            "name": "setWhatParticipantDid",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020what_participant_did\u0020\u003D\u00204\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryActivity.html#method_setWhatParticipantDid"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryActivity\u003A\u003AgetOutcome\u0028\u0029",
+            "name": "getOutcome",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020outcome\u0020\u003D\u00205\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryActivity.html#method_getOutcome"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryActivity\u003A\u003AsetOutcome\u0028\u0029",
+            "name": "setOutcome",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020outcome\u0020\u003D\u00205\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryActivity.html#method_setOutcome"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryActivity\u003A\u003A\u0024title",
+            "name": "title",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020title\u0020\u003D\u00201\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryActivity.html#property_title"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryActivity\u003A\u003A\u0024surface",
+            "name": "surface",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020surface\u0020\u003D\u00202\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryActivity.html#property_surface"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryActivity\u003A\u003A\u0024what_agent_did",
+            "name": "what_agent_did",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020what_agent_did\u0020\u003D\u00203\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryActivity.html#property_what_agent_did"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryActivity\u003A\u003A\u0024what_participant_did",
+            "name": "what_participant_did",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020what_participant_did\u0020\u003D\u00204\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryActivity.html#property_what_participant_did"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryActivity\u003A\u003A\u0024outcome",
+            "name": "outcome",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020outcome\u0020\u003D\u00205\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryActivity.html#property_outcome"
+        },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation",
             "name": "AIAgentSummaryContinuation",
             "summary": "Generated\u0020from\u0020protobuf\u0020message\u0020\u003Ccode\u003Eplugnmeet.AIAgentSummaryContinuation\u003C\/code\u003E",
@@ -9486,64 +9596,199 @@ Search.appendIndex(
             "summary": "Constructor.",
             "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method___construct"
         },                {
-            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AgetNextSessionFocus\u0028\u0029",
-            "name": "getNextSessionFocus",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020next_session_focus\u0020\u003D\u00201\u003B\u003C\/code\u003E",
-            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_getNextSessionFocus"
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AgetWhatWasCovered\u0028\u0029",
+            "name": "getWhatWasCovered",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020string\u0020what_was_covered\u0020\u003D\u00201\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_getWhatWasCovered"
         },                {
-            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AsetNextSessionFocus\u0028\u0029",
-            "name": "setNextSessionFocus",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020next_session_focus\u0020\u003D\u00201\u003B\u003C\/code\u003E",
-            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_setNextSessionFocus"
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AsetWhatWasCovered\u0028\u0029",
+            "name": "setWhatWasCovered",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020string\u0020what_was_covered\u0020\u003D\u00201\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_setWhatWasCovered"
         },                {
-            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AgetRecommendedWarmUp\u0028\u0029",
-            "name": "getRecommendedWarmUp",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020recommended_warm_up\u0020\u003D\u00202\u003B\u003C\/code\u003E",
-            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_getRecommendedWarmUp"
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AgetCompletedActivities\u0028\u0029",
+            "name": "getCompletedActivities",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020.plugnmeet.AIAgentSummaryActivity\u0020completed_activities\u0020\u003D\u00202\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_getCompletedActivities"
         },                {
-            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AsetRecommendedWarmUp\u0028\u0029",
-            "name": "setRecommendedWarmUp",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020recommended_warm_up\u0020\u003D\u00202\u003B\u003C\/code\u003E",
-            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_setRecommendedWarmUp"
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AsetCompletedActivities\u0028\u0029",
+            "name": "setCompletedActivities",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020.plugnmeet.AIAgentSummaryActivity\u0020completed_activities\u0020\u003D\u00202\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_setCompletedActivities"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AgetLastCompletedActivity\u0028\u0029",
+            "name": "getLastCompletedActivity",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020last_completed_activity\u0020\u003D\u00203\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_getLastCompletedActivity"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AsetLastCompletedActivity\u0028\u0029",
+            "name": "setLastCompletedActivity",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020last_completed_activity\u0020\u003D\u00203\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_setLastCompletedActivity"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AgetActiveActivityAtStop\u0028\u0029",
+            "name": "getActiveActivityAtStop",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020active_activity_at_stop\u0020\u003D\u00204\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_getActiveActivityAtStop"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AsetActiveActivityAtStop\u0028\u0029",
+            "name": "setActiveActivityAtStop",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020active_activity_at_stop\u0020\u003D\u00204\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_setActiveActivityAtStop"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AgetExactStoppingPoint\u0028\u0029",
+            "name": "getExactStoppingPoint",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020exact_stopping_point\u0020\u003D\u00205\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_getExactStoppingPoint"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AsetExactStoppingPoint\u0028\u0029",
+            "name": "setExactStoppingPoint",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020exact_stopping_point\u0020\u003D\u00205\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_setExactStoppingPoint"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AgetOpenQuestionsOrLoops\u0028\u0029",
+            "name": "getOpenQuestionsOrLoops",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020string\u0020open_questions_or_loops\u0020\u003D\u00206\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_getOpenQuestionsOrLoops"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AsetOpenQuestionsOrLoops\u0028\u0029",
+            "name": "setOpenQuestionsOrLoops",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020string\u0020open_questions_or_loops\u0020\u003D\u00206\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_setOpenQuestionsOrLoops"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AgetUnfinishedSubtopics\u0028\u0029",
             "name": "getUnfinishedSubtopics",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020string\u0020unfinished_subtopics\u0020\u003D\u00203\u003B\u003C\/code\u003E",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020string\u0020unfinished_subtopics\u0020\u003D\u00207\u003B\u003C\/code\u003E",
             "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_getUnfinishedSubtopics"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AsetUnfinishedSubtopics\u0028\u0029",
             "name": "setUnfinishedSubtopics",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020string\u0020unfinished_subtopics\u0020\u003D\u00203\u003B\u003C\/code\u003E",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020string\u0020unfinished_subtopics\u0020\u003D\u00207\u003B\u003C\/code\u003E",
             "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_setUnfinishedSubtopics"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AgetNextSessionFocus\u0028\u0029",
+            "name": "getNextSessionFocus",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020next_session_focus\u0020\u003D\u00208\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_getNextSessionFocus"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AsetNextSessionFocus\u0028\u0029",
+            "name": "setNextSessionFocus",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020next_session_focus\u0020\u003D\u00208\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_setNextSessionFocus"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AgetRecommendedWarmUp\u0028\u0029",
+            "name": "getRecommendedWarmUp",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020recommended_warm_up\u0020\u003D\u00209\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_getRecommendedWarmUp"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AsetRecommendedWarmUp\u0028\u0029",
+            "name": "setRecommendedWarmUp",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020recommended_warm_up\u0020\u003D\u00209\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_setRecommendedWarmUp"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AgetNextConcreteAction\u0028\u0029",
+            "name": "getNextConcreteAction",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020next_concrete_action\u0020\u003D\u002010\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_getNextConcreteAction"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AsetNextConcreteAction\u0028\u0029",
+            "name": "setNextConcreteAction",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020next_concrete_action\u0020\u003D\u002010\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_setNextConcreteAction"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AgetNextStepSuccessCriteria\u0028\u0029",
+            "name": "getNextStepSuccessCriteria",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020string\u0020next_step_success_criteria\u0020\u003D\u002011\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_getNextStepSuccessCriteria"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AsetNextStepSuccessCriteria\u0028\u0029",
+            "name": "setNextStepSuccessCriteria",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020string\u0020next_step_success_criteria\u0020\u003D\u002011\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_setNextStepSuccessCriteria"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AgetNextSessionPlan\u0028\u0029",
+            "name": "getNextSessionPlan",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020.plugnmeet.AIAgentSummaryNextStep\u0020next_session_plan\u0020\u003D\u002012\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_getNextSessionPlan"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AsetNextSessionPlan\u0028\u0029",
+            "name": "setNextSessionPlan",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020.plugnmeet.AIAgentSummaryNextStep\u0020next_session_plan\u0020\u003D\u002012\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_setNextSessionPlan"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AgetPreviousSessionContextPrompt\u0028\u0029",
             "name": "getPreviousSessionContextPrompt",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020previous_session_context_prompt\u0020\u003D\u00204\u003B\u003C\/code\u003E",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020previous_session_context_prompt\u0020\u003D\u002013\u003B\u003C\/code\u003E",
             "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_getPreviousSessionContextPrompt"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003AsetPreviousSessionContextPrompt\u0028\u0029",
             "name": "setPreviousSessionContextPrompt",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020previous_session_context_prompt\u0020\u003D\u00204\u003B\u003C\/code\u003E",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020previous_session_context_prompt\u0020\u003D\u002013\u003B\u003C\/code\u003E",
             "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#method_setPreviousSessionContextPrompt"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003A\u0024what_was_covered",
+            "name": "what_was_covered",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020string\u0020what_was_covered\u0020\u003D\u00201\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#property_what_was_covered"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003A\u0024completed_activities",
+            "name": "completed_activities",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020.plugnmeet.AIAgentSummaryActivity\u0020completed_activities\u0020\u003D\u00202\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#property_completed_activities"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003A\u0024last_completed_activity",
+            "name": "last_completed_activity",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020last_completed_activity\u0020\u003D\u00203\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#property_last_completed_activity"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003A\u0024active_activity_at_stop",
+            "name": "active_activity_at_stop",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020active_activity_at_stop\u0020\u003D\u00204\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#property_active_activity_at_stop"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003A\u0024exact_stopping_point",
+            "name": "exact_stopping_point",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020exact_stopping_point\u0020\u003D\u00205\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#property_exact_stopping_point"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003A\u0024open_questions_or_loops",
+            "name": "open_questions_or_loops",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020string\u0020open_questions_or_loops\u0020\u003D\u00206\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#property_open_questions_or_loops"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003A\u0024unfinished_subtopics",
+            "name": "unfinished_subtopics",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020string\u0020unfinished_subtopics\u0020\u003D\u00207\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#property_unfinished_subtopics"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003A\u0024next_session_focus",
             "name": "next_session_focus",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020next_session_focus\u0020\u003D\u00201\u003B\u003C\/code\u003E",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020next_session_focus\u0020\u003D\u00208\u003B\u003C\/code\u003E",
             "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#property_next_session_focus"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003A\u0024recommended_warm_up",
             "name": "recommended_warm_up",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020recommended_warm_up\u0020\u003D\u00202\u003B\u003C\/code\u003E",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020recommended_warm_up\u0020\u003D\u00209\u003B\u003C\/code\u003E",
             "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#property_recommended_warm_up"
         },                {
-            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003A\u0024unfinished_subtopics",
-            "name": "unfinished_subtopics",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020string\u0020unfinished_subtopics\u0020\u003D\u00203\u003B\u003C\/code\u003E",
-            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#property_unfinished_subtopics"
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003A\u0024next_concrete_action",
+            "name": "next_concrete_action",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020next_concrete_action\u0020\u003D\u002010\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#property_next_concrete_action"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003A\u0024next_step_success_criteria",
+            "name": "next_step_success_criteria",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020string\u0020next_step_success_criteria\u0020\u003D\u002011\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#property_next_step_success_criteria"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003A\u0024next_session_plan",
+            "name": "next_session_plan",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020.plugnmeet.AIAgentSummaryNextStep\u0020next_session_plan\u0020\u003D\u002012\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#property_next_session_plan"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryContinuation\u003A\u003A\u0024previous_session_context_prompt",
             "name": "previous_session_context_prompt",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020previous_session_context_prompt\u0020\u003D\u00204\u003B\u003C\/code\u003E",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020previous_session_context_prompt\u0020\u003D\u002013\u003B\u003C\/code\u003E",
             "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryContinuation.html#property_previous_session_context_prompt"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryEvaluation",
@@ -9675,6 +9920,76 @@ Search.appendIndex(
             "name": "rubric_notes",
             "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020rubric_notes\u0020\u003D\u00208\u003B\u003C\/code\u003E",
             "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryEvaluation.html#property_rubric_notes"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryNextStep",
+            "name": "AIAgentSummaryNextStep",
+            "summary": "Generated\u0020from\u0020protobuf\u0020message\u0020\u003Ccode\u003Eplugnmeet.AIAgentSummaryNextStep\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryNextStep.html"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryNextStep\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "Constructor.",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryNextStep.html#method___construct"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryNextStep\u003A\u003AgetOrder\u0028\u0029",
+            "name": "getOrder",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eint32\u0020order\u0020\u003D\u00201\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryNextStep.html#method_getOrder"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryNextStep\u003A\u003AsetOrder\u0028\u0029",
+            "name": "setOrder",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eint32\u0020order\u0020\u003D\u00201\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryNextStep.html#method_setOrder"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryNextStep\u003A\u003AgetObjective\u0028\u0029",
+            "name": "getObjective",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020objective\u0020\u003D\u00202\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryNextStep.html#method_getObjective"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryNextStep\u003A\u003AsetObjective\u0028\u0029",
+            "name": "setObjective",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020objective\u0020\u003D\u00202\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryNextStep.html#method_setObjective"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryNextStep\u003A\u003AgetActivity\u0028\u0029",
+            "name": "getActivity",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020activity\u0020\u003D\u00203\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryNextStep.html#method_getActivity"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryNextStep\u003A\u003AsetActivity\u0028\u0029",
+            "name": "setActivity",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020activity\u0020\u003D\u00203\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryNextStep.html#method_setActivity"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryNextStep\u003A\u003AgetSuccessCriteria\u0028\u0029",
+            "name": "getSuccessCriteria",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020success_criteria\u0020\u003D\u00204\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryNextStep.html#method_getSuccessCriteria"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryNextStep\u003A\u003AsetSuccessCriteria\u0028\u0029",
+            "name": "setSuccessCriteria",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020success_criteria\u0020\u003D\u00204\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryNextStep.html#method_setSuccessCriteria"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryNextStep\u003A\u003A\u0024order",
+            "name": "order",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eint32\u0020order\u0020\u003D\u00201\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryNextStep.html#property_order"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryNextStep\u003A\u003A\u0024objective",
+            "name": "objective",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020objective\u0020\u003D\u00202\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryNextStep.html#property_objective"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryNextStep\u003A\u003A\u0024activity",
+            "name": "activity",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020activity\u0020\u003D\u00203\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryNextStep.html#property_activity"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryNextStep\u003A\u003A\u0024success_criteria",
+            "name": "success_criteria",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020success_criteria\u0020\u003D\u00204\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentSummaryNextStep.html#property_success_criteria"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentSummaryProgressEntry",
             "name": "AIAgentSummaryProgressEntry",
@@ -10850,6 +11165,231 @@ Search.appendIndex(
             "name": "duration_ms",
             "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eint64\u0020duration_ms\u0020\u003D\u00205\u003B\u003C\/code\u003E",
             "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentToolResultMsg.html#property_duration_ms"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript",
+            "name": "AIAgentTranscript",
+            "summary": "AI\u0020agent\u0020transcript\u0020contract\u0020for\u0020the\u0020AI_AGENT_TRANSCRIPT\u0020artifact.",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "Constructor.",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#method___construct"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003AgetGeneratedAt\u0028\u0029",
+            "name": "getGeneratedAt",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020generated_at\u0020\u003D\u00201\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#method_getGeneratedAt"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003AsetGeneratedAt\u0028\u0029",
+            "name": "setGeneratedAt",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020generated_at\u0020\u003D\u00201\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#method_setGeneratedAt"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003AgetSummaryArtifactId\u0028\u0029",
+            "name": "getSummaryArtifactId",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020summary_artifact_id\u0020\u003D\u00202\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#method_getSummaryArtifactId"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003AhasSummaryArtifactId\u0028\u0029",
+            "name": "hasSummaryArtifactId",
+            "summary": "",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#method_hasSummaryArtifactId"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003AclearSummaryArtifactId\u0028\u0029",
+            "name": "clearSummaryArtifactId",
+            "summary": "",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#method_clearSummaryArtifactId"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003AsetSummaryArtifactId\u0028\u0029",
+            "name": "setSummaryArtifactId",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020summary_artifact_id\u0020\u003D\u00202\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#method_setSummaryArtifactId"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003AgetUserInfo\u0028\u0029",
+            "name": "getUserInfo",
+            "summary": "the\u0020learner\u0020of\u0020the\u00201\u002Don\u002D1\u0020session\u003B\u0020always\u0020present",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#method_getUserInfo"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003AhasUserInfo\u0028\u0029",
+            "name": "hasUserInfo",
+            "summary": "",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#method_hasUserInfo"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003AclearUserInfo\u0028\u0029",
+            "name": "clearUserInfo",
+            "summary": "",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#method_clearUserInfo"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003AsetUserInfo\u0028\u0029",
+            "name": "setUserInfo",
+            "summary": "the\u0020learner\u0020of\u0020the\u00201\u002Don\u002D1\u0020session\u003B\u0020always\u0020present",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#method_setUserInfo"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003AgetSession\u0028\u0029",
+            "name": "getSession",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003E.plugnmeet.AIAgentSummarySession\u0020session\u0020\u003D\u00204\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#method_getSession"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003AhasSession\u0028\u0029",
+            "name": "hasSession",
+            "summary": "",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#method_hasSession"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003AclearSession\u0028\u0029",
+            "name": "clearSession",
+            "summary": "",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#method_clearSession"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003AsetSession\u0028\u0029",
+            "name": "setSession",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003E.plugnmeet.AIAgentSummarySession\u0020session\u0020\u003D\u00204\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#method_setSession"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003AgetIsTruncated\u0028\u0029",
+            "name": "getIsTruncated",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Ebool\u0020is_truncated\u0020\u003D\u00205\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#method_getIsTruncated"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003AsetIsTruncated\u0028\u0029",
+            "name": "setIsTruncated",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Ebool\u0020is_truncated\u0020\u003D\u00205\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#method_setIsTruncated"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003AgetEntries\u0028\u0029",
+            "name": "getEntries",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020.plugnmeet.AIAgentTranscriptEntry\u0020entries\u0020\u003D\u00206\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#method_getEntries"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003AsetEntries\u0028\u0029",
+            "name": "setEntries",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020.plugnmeet.AIAgentTranscriptEntry\u0020entries\u0020\u003D\u00206\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#method_setEntries"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003A\u0024generated_at",
+            "name": "generated_at",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020generated_at\u0020\u003D\u00201\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#property_generated_at"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003A\u0024summary_artifact_id",
+            "name": "summary_artifact_id",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020summary_artifact_id\u0020\u003D\u00202\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#property_summary_artifact_id"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003A\u0024user_info",
+            "name": "user_info",
+            "summary": "the\u0020learner\u0020of\u0020the\u00201\u002Don\u002D1\u0020session\u003B\u0020always\u0020present",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#property_user_info"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003A\u0024session",
+            "name": "session",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003E.plugnmeet.AIAgentSummarySession\u0020session\u0020\u003D\u00204\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#property_session"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003A\u0024is_truncated",
+            "name": "is_truncated",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Ebool\u0020is_truncated\u0020\u003D\u00205\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#property_is_truncated"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscript\u003A\u003A\u0024entries",
+            "name": "entries",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Erepeated\u0020.plugnmeet.AIAgentTranscriptEntry\u0020entries\u0020\u003D\u00206\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscript.html#property_entries"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscriptEntry",
+            "name": "AIAgentTranscriptEntry",
+            "summary": "Generated\u0020from\u0020protobuf\u0020message\u0020\u003Ccode\u003Eplugnmeet.AIAgentTranscriptEntry\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscriptEntry.html"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscriptEntry\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "Constructor.",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscriptEntry.html#method___construct"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscriptEntry\u003A\u003AgetSequence\u0028\u0029",
+            "name": "getSequence",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Euint32\u0020sequence\u0020\u003D\u00201\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscriptEntry.html#method_getSequence"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscriptEntry\u003A\u003AsetSequence\u0028\u0029",
+            "name": "setSequence",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Euint32\u0020sequence\u0020\u003D\u00201\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscriptEntry.html#method_setSequence"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscriptEntry\u003A\u003AgetTimestamp\u0028\u0029",
+            "name": "getTimestamp",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eint64\u0020timestamp\u0020\u003D\u00202\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscriptEntry.html#method_getTimestamp"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscriptEntry\u003A\u003AsetTimestamp\u0028\u0029",
+            "name": "setTimestamp",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eint64\u0020timestamp\u0020\u003D\u00202\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscriptEntry.html#method_setTimestamp"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscriptEntry\u003A\u003AgetRole\u0028\u0029",
+            "name": "getRole",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020role\u0020\u003D\u00203\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscriptEntry.html#method_getRole"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscriptEntry\u003A\u003AsetRole\u0028\u0029",
+            "name": "setRole",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020role\u0020\u003D\u00203\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscriptEntry.html#method_setRole"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscriptEntry\u003A\u003AgetText\u0028\u0029",
+            "name": "getText",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020text\u0020\u003D\u00204\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscriptEntry.html#method_getText"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscriptEntry\u003A\u003AsetText\u0028\u0029",
+            "name": "setText",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020text\u0020\u003D\u00204\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscriptEntry.html#method_setText"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscriptEntry\u003A\u003AgetToolName\u0028\u0029",
+            "name": "getToolName",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020tool_name\u0020\u003D\u00205\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscriptEntry.html#method_getToolName"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscriptEntry\u003A\u003AhasToolName\u0028\u0029",
+            "name": "hasToolName",
+            "summary": "",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscriptEntry.html#method_hasToolName"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscriptEntry\u003A\u003AclearToolName\u0028\u0029",
+            "name": "clearToolName",
+            "summary": "",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscriptEntry.html#method_clearToolName"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscriptEntry\u003A\u003AsetToolName\u0028\u0029",
+            "name": "setToolName",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020tool_name\u0020\u003D\u00205\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscriptEntry.html#method_setToolName"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscriptEntry\u003A\u003A\u0024sequence",
+            "name": "sequence",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Euint32\u0020sequence\u0020\u003D\u00201\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscriptEntry.html#property_sequence"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscriptEntry\u003A\u003A\u0024timestamp",
+            "name": "timestamp",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eint64\u0020timestamp\u0020\u003D\u00202\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscriptEntry.html#property_timestamp"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscriptEntry\u003A\u003A\u0024role",
+            "name": "role",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020role\u0020\u003D\u00203\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscriptEntry.html#property_role"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscriptEntry\u003A\u003A\u0024text",
+            "name": "text",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Estring\u0020text\u0020\u003D\u00204\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscriptEntry.html#property_text"
+        },                {
+            "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentTranscriptEntry\u003A\u003A\u0024tool_name",
+            "name": "tool_name",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020tool_name\u0020\u003D\u00205\u003B\u003C\/code\u003E",
+            "url": "classes/Mynaparrot-PlugnmeetProto-AIAgentTranscriptEntry.html#property_tool_name"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\AIAgentWhiteboardSceneMsg",
             "name": "AIAgentWhiteboardSceneMsg",
@@ -12653,7 +13193,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\BreakoutRoom\u003A\u003AgetAiAgentContext\u0028\u0029",
             "name": "getAiAgentContext",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020ai_agent_context\u0020\u003D\u00208\u0020\u005B\u0028.buf.validate.field\u0029\u0020\u003D\u0020\u007B\u003C\/code\u003E",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020ai_agent_context\u0020\u003D\u00208\u003B\u003C\/code\u003E",
             "url": "classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_getAiAgentContext"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\BreakoutRoom\u003A\u003AhasAiAgentContext\u0028\u0029",
@@ -12668,7 +13208,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\BreakoutRoom\u003A\u003AsetAiAgentContext\u0028\u0029",
             "name": "setAiAgentContext",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020ai_agent_context\u0020\u003D\u00208\u0020\u005B\u0028.buf.validate.field\u0029\u0020\u003D\u0020\u007B\u003C\/code\u003E",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020ai_agent_context\u0020\u003D\u00208\u003B\u003C\/code\u003E",
             "url": "classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#method_setAiAgentContext"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\BreakoutRoom\u003A\u003AgetEnableAiAgent\u0028\u0029",
@@ -12728,7 +13268,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\BreakoutRoom\u003A\u003A\u0024ai_agent_context",
             "name": "ai_agent_context",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020ai_agent_context\u0020\u003D\u00208\u0020\u005B\u0028.buf.validate.field\u0029\u0020\u003D\u0020\u007B\u003C\/code\u003E",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020ai_agent_context\u0020\u003D\u00208\u003B\u003C\/code\u003E",
             "url": "classes/Mynaparrot-PlugnmeetProto-BreakoutRoom.html#property_ai_agent_context"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\BreakoutRoom\u003A\u003A\u0024enable_ai_agent",
@@ -14738,7 +15278,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\CreateBreakoutRoomsReq\u003A\u003AgetAiAgentContext\u0028\u0029",
             "name": "getAiAgentContext",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020ai_agent_context\u0020\u003D\u002013\u0020\u005B\u0028.buf.validate.field\u0029\u0020\u003D\u0020\u007B\u003C\/code\u003E",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020ai_agent_context\u0020\u003D\u002013\u003B\u003C\/code\u003E",
             "url": "classes/Mynaparrot-PlugnmeetProto-CreateBreakoutRoomsReq.html#method_getAiAgentContext"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\CreateBreakoutRoomsReq\u003A\u003AhasAiAgentContext\u0028\u0029",
@@ -14753,7 +15293,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\CreateBreakoutRoomsReq\u003A\u003AsetAiAgentContext\u0028\u0029",
             "name": "setAiAgentContext",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020ai_agent_context\u0020\u003D\u002013\u0020\u005B\u0028.buf.validate.field\u0029\u0020\u003D\u0020\u007B\u003C\/code\u003E",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020ai_agent_context\u0020\u003D\u002013\u003B\u003C\/code\u003E",
             "url": "classes/Mynaparrot-PlugnmeetProto-CreateBreakoutRoomsReq.html#method_setAiAgentContext"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\CreateBreakoutRoomsReq\u003A\u003A\u0024room_id",
@@ -14813,7 +15353,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\CreateBreakoutRoomsReq\u003A\u003A\u0024ai_agent_context",
             "name": "ai_agent_context",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020ai_agent_context\u0020\u003D\u002013\u0020\u005B\u0028.buf.validate.field\u0029\u0020\u003D\u0020\u007B\u003C\/code\u003E",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020ai_agent_context\u0020\u003D\u002013\u003B\u003C\/code\u003E",
             "url": "classes/Mynaparrot-PlugnmeetProto-CreateBreakoutRoomsReq.html#property_ai_agent_context"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\CreateIngressReq",
@@ -33118,7 +33658,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\UserMetadata\u003A\u003AgetPreviousSessionContext\u0028\u0029",
             "name": "getPreviousSessionContext",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020previous_session_context\u0020\u003D\u002012\u0020\u005B\u0028.buf.validate.field\u0029\u0020\u003D\u0020\u007B\u003C\/code\u003E",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020previous_session_context\u0020\u003D\u002012\u003B\u003C\/code\u003E",
             "url": "classes/Mynaparrot-PlugnmeetProto-UserMetadata.html#method_getPreviousSessionContext"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\UserMetadata\u003A\u003AhasPreviousSessionContext\u0028\u0029",
@@ -33133,7 +33673,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\UserMetadata\u003A\u003AsetPreviousSessionContext\u0028\u0029",
             "name": "setPreviousSessionContext",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020previous_session_context\u0020\u003D\u002012\u0020\u005B\u0028.buf.validate.field\u0029\u0020\u003D\u0020\u007B\u003C\/code\u003E",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020previous_session_context\u0020\u003D\u002012\u003B\u003C\/code\u003E",
             "url": "classes/Mynaparrot-PlugnmeetProto-UserMetadata.html#method_setPreviousSessionContext"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\UserMetadata\u003A\u003AgetWaitingQueueInfo\u0028\u0029",
@@ -33213,7 +33753,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\UserMetadata\u003A\u003A\u0024previous_session_context",
             "name": "previous_session_context",
-            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020previous_session_context\u0020\u003D\u002012\u0020\u005B\u0028.buf.validate.field\u0029\u0020\u003D\u0020\u007B\u003C\/code\u003E",
+            "summary": "Generated\u0020from\u0020protobuf\u0020field\u0020\u003Ccode\u003Eoptional\u0020string\u0020previous_session_context\u0020\u003D\u002012\u003B\u003C\/code\u003E",
             "url": "classes/Mynaparrot-PlugnmeetProto-UserMetadata.html#property_previous_session_context"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\UserMetadata\u003A\u003A\u0024waiting_queue_info",
