@@ -7,6 +7,8 @@ cd protocol
 ./generate.sh
 cd ../
 
+printf "\n\nProtoc version: $(protoc --version)\n\n"
+
 protoc \
   --proto_path=./protocol/proto_files \
   --proto_path=./protocol/tmp/protovalidate/proto/protovalidate \
