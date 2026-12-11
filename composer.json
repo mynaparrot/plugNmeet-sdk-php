@@ -30,7 +30,7 @@
     "ext-bcmath": "*",
     "ramsey/uuid": "4.10.0",
     "firebase/php-jwt": "7.3.0",
-    "guzzlehttp/guzzle": "7.17.2",
+    "guzzlehttp/guzzle": "7.18.0",
     "google/protobuf": "5.37.0"
   },
   "require-dev": {
