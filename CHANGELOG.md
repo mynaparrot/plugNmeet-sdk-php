@@ -1,5 +1,39 @@
 # Changelog
 
+## [2.3.0](https://github.com/mynaparrot/plugNmeet-sdk-php/compare/v2.2.8...v2.3.0) (2026-12-11)
+
+
+### Features
+
+* 1-on-1 AI agent ([01cd5f5](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/01cd5f5c32afe6a5d0eb0f7a45ce781573763aec))
+
+
+### Bug Fixes
+
+* add proper error response ([7abc82a](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/7abc82a110d408fdf3915cc4ec4d26222f9e95f7))
+* **deps:** update dependency firebase/php-jwt to v7.2.2 ([b33da16](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/b33da16d4245bb5605585c1f65e71e343150f795))
+* **deps:** update dependency firebase/php-jwt to v7.2.2 ([260be76](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/260be76edea15f726d84ff46e738f7cb1a6d4538))
+* **deps:** update dependency firebase/php-jwt to v7.3.0 ([a25f36d](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/a25f36d3a63b2a1f4324d4a5075fd5366e3fc8b6))
+* **deps:** update dependency firebase/php-jwt to v7.3.0 ([df8b890](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/df8b890b0ba45e155ab28bf684c651572c83c81e))
+* **deps:** update dependency google/protobuf to v5.37.0 ([75fd218](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/75fd218ff72983e3337a91c4233d2407faf5ef1f))
+* **deps:** update dependency google/protobuf to v5.37.0 ([c621bd6](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/c621bd6ba004b3ae6578ea989b8f3eb24b281fdf))
+* **deps:** update dependency guzzlehttp/guzzle to v7.17.2 ([8277579](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/8277579e6772978adcad4d6a17efb8d274256df0))
+* **deps:** update dependency guzzlehttp/guzzle to v7.17.2 ([124217f](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/124217fc556b1b456f52424110799736d44ebf9b))
+* **deps:** update dependency guzzlehttp/guzzle to v7.18.0 ([ae28ca5](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/ae28ca571271db12e6a8df703af295a56ac395e6))
+* **deps:** update dependency guzzlehttp/guzzle to v7.18.0 ([dca10be](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/dca10be9020403f763490473981da85372c95971))
+* **deps:** update dependency ramsey/uuid to v4.10.0 ([7629f4f](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/7629f4f76622d75d07d40bfa899e1f84a906b6e3))
+* **deps:** update dependency ramsey/uuid to v4.10.0 ([923375d](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/923375d737a2f52ea981253e5a376a611435538d))
+* display `protoc` version ([fab5a33](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/fab5a33987ef20188fbb1830ffc244e83c35c4e4))
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency overtrue/phplint to v9.8.4 ([adc3d01](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/adc3d013d8c2eb1dfecc307f61682fb8c4a1e5f0))
+* **deps:** update dependency overtrue/phplint to v9.8.4 ([15fd6ef](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/15fd6efae18d65fd2ef599658ab3f0ea252ef88f))
+* **deps:** update dependency phpunit/phpunit to v13.5.1 ([#100](https://github.com/mynaparrot/plugNmeet-sdk-php/issues/100)) ([43225a3](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/43225a3426b742bcdad7dd37873aab6c5db0372e))
+* **deps:** update dependency phpunit/phpunit to v13.5.2 ([021162c](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/021162c5fa5588ef62494a556d5a9d80caede83d))
+* **deps:** update dependency phpunit/phpunit to v13.5.2 ([5f331db](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/5f331dbc4c0dca8229ead8c3ceb367d70d7ff62c))
+
 ## [2.2.8](https://github.com/mynaparrot/plugNmeet-sdk-php/compare/v2.2.7...v2.2.8) (2026-10-22)
 
 
