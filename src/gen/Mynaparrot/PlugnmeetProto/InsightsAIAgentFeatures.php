@@ -78,121 +78,111 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     protected $activity_rules = null;
     /**
      * language & voice delivery
+     * BCP-47 default for the agent's speech, conversation, explanations and text;
+     * empty defaults to "en".
      *
-     * Generated from protobuf field <code>optional string spoken_lang = 13;</code>
+     * Generated from protobuf field <code>optional string agent_lang = 13;</code>
      */
-    protected $spoken_lang = null;
-    /**
-     * BCP-47: language being learned (empty = no language-learning profile)
-     *
-     * Generated from protobuf field <code>optional string target_lang = 14;</code>
-     */
-    protected $target_lang = null;
-    /**
-     * language the agent explains in; empty -> spoken_lang
-     *
-     * Generated from protobuf field <code>optional string instruction_lang = 15;</code>
-     */
-    protected $instruction_lang = null;
+    protected $agent_lang = null;
     /**
      * provider voice id; must be in server allow-list
      *
-     * Generated from protobuf field <code>optional string voice = 16;</code>
+     * Generated from protobuf field <code>optional string voice = 14;</code>
      */
     protected $voice = null;
     /**
-     * Generated from protobuf field <code>optional float speaking_rate = 17 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>optional float speaking_rate = 15 [(.buf.validate.field) = {</code>
      */
     protected $speaking_rate = null;
     /**
      * workspace & tool capabilities
      *
-     * Generated from protobuf field <code>bool allow_whiteboard_write = 18;</code>
+     * Generated from protobuf field <code>bool allow_whiteboard_write = 16;</code>
      */
     protected $allow_whiteboard_write = false;
     /**
      * default true
      *
-     * Generated from protobuf field <code>bool allow_vision_capture = 19;</code>
+     * Generated from protobuf field <code>bool allow_vision_capture = 17;</code>
      */
     protected $allow_vision_capture = false;
     /**
      * default 1200, max 5000
      *
-     * Generated from protobuf field <code>uint32 vision_debounce_ms = 20;</code>
+     * Generated from protobuf field <code>uint32 vision_debounce_ms = 18;</code>
      */
     protected $vision_debounce_ms = 0;
     /**
      * default 1024, range 512..1600
      *
-     * Generated from protobuf field <code>uint32 vision_max_edge_px = 21;</code>
+     * Generated from protobuf field <code>uint32 vision_max_edge_px = 19;</code>
      */
     protected $vision_max_edge_px = 0;
     /**
      * default true
      *
-     * Generated from protobuf field <code>bool allow_polls = 22;</code>
+     * Generated from protobuf field <code>bool allow_polls = 20;</code>
      */
     protected $allow_polls = false;
     /**
      * default true
      *
-     * Generated from protobuf field <code>bool allow_chat_message = 23;</code>
+     * Generated from protobuf field <code>bool allow_chat_message = 21;</code>
      */
     protected $allow_chat_message = false;
     /**
      * default true
      *
-     * Generated from protobuf field <code>bool allow_notepad_write = 24;</code>
+     * Generated from protobuf field <code>bool allow_notepad_write = 22;</code>
      */
     protected $allow_notepad_write = false;
     /**
      * external knowledge & external MCP servers
      *
-     * Generated from protobuf field <code>bool allow_web_fetch = 25;</code>
+     * Generated from protobuf field <code>bool allow_web_fetch = 23;</code>
      */
     protected $allow_web_fetch = false;
     /**
-     * Generated from protobuf field <code>repeated string allowed_knowledge_urls = 26 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>repeated string allowed_knowledge_urls = 24 [(.buf.validate.field) = {</code>
      */
     private $allowed_knowledge_urls;
     /**
-     * default 3600, range 60..86400
+     * default 86400, minimum 60, longer values are allowed
      *
-     * Generated from protobuf field <code>uint32 knowledge_cache_ttl_seconds = 27;</code>
+     * Generated from protobuf field <code>uint32 knowledge_cache_ttl_seconds = 25;</code>
      */
     protected $knowledge_cache_ttl_seconds = 0;
     /**
-     * Generated from protobuf field <code>map<string, .plugnmeet.ExternalMCPServerConfig> mcp_servers = 28 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>map<string, .plugnmeet.ExternalMCPServerConfig> mcp_servers = 26 [(.buf.validate.field) = {</code>
      */
     private $mcp_servers;
     /**
      * cost & duration caps
      *
-     * Generated from protobuf field <code>uint32 max_session_seconds = 29 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>uint32 max_session_seconds = 27 [(.buf.validate.field) = {</code>
      */
     protected $max_session_seconds = 0;
     /**
      * 0 = server default
      *
-     * Generated from protobuf field <code>uint32 max_audio_minutes = 30 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>uint32 max_audio_minutes = 28 [(.buf.validate.field) = {</code>
      */
     protected $max_audio_minutes = 0;
     /**
      * Optional host-supplied provider credentials and endpoint overrides.
      * Accepted on room creation and stripped before metadata is published.
      *
-     * Generated from protobuf field <code>optional .plugnmeet.InsightsAIAgentCustomProvider custom_provider = 31;</code>
+     * Generated from protobuf field <code>optional .plugnmeet.InsightsAIAgentCustomProvider custom_provider = 29;</code>
      */
     protected $custom_provider = null;
     /**
      * all internal usage fields (host may not set)
      *
-     * Generated from protobuf field <code>bool is_enabled = 32 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>bool is_enabled = 30 [(.buf.validate.field) = {</code>
      */
     protected $is_enabled = false;
     /**
-     * Generated from protobuf field <code>optional string active_session_id = 33 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>optional string active_session_id = 31 [(.buf.validate.field) = {</code>
      */
     protected $active_session_id = null;
 
@@ -221,12 +211,10 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
      *     @type int $topic_anchor_interval_turns
      *           default 6, range 3..12
      *     @type \Mynaparrot\PlugnmeetProto\InsightsAIAgentActivityRules $activity_rules
-     *     @type string $spoken_lang
+     *     @type string $agent_lang
      *           language & voice delivery
-     *     @type string $target_lang
-     *           BCP-47: language being learned (empty = no language-learning profile)
-     *     @type string $instruction_lang
-     *           language the agent explains in; empty -> spoken_lang
+     *           BCP-47 default for the agent's speech, conversation, explanations and text;
+     *           empty defaults to "en".
      *     @type string $voice
      *           provider voice id; must be in server allow-list
      *     @type float $speaking_rate
@@ -248,7 +236,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
      *           external knowledge & external MCP servers
      *     @type string[] $allowed_knowledge_urls
      *     @type int $knowledge_cache_ttl_seconds
-     *           default 3600, range 60..86400
+     *           default 86400, minimum 60, longer values are allowed
      *     @type array|\Google\Protobuf\Internal\MapField $mcp_servers
      *     @type int $max_session_seconds
      *           cost & duration caps
@@ -597,108 +585,40 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
 
     /**
      * language & voice delivery
+     * BCP-47 default for the agent's speech, conversation, explanations and text;
+     * empty defaults to "en".
      *
-     * Generated from protobuf field <code>optional string spoken_lang = 13;</code>
+     * Generated from protobuf field <code>optional string agent_lang = 13;</code>
      * @return string
      */
-    public function getSpokenLang()
+    public function getAgentLang()
     {
-        return isset($this->spoken_lang) ? $this->spoken_lang : '';
+        return isset($this->agent_lang) ? $this->agent_lang : '';
     }
 
-    public function hasSpokenLang()
+    public function hasAgentLang()
     {
-        return isset($this->spoken_lang);
+        return isset($this->agent_lang);
     }
 
-    public function clearSpokenLang()
+    public function clearAgentLang()
     {
-        unset($this->spoken_lang);
+        unset($this->agent_lang);
     }
 
     /**
      * language & voice delivery
+     * BCP-47 default for the agent's speech, conversation, explanations and text;
+     * empty defaults to "en".
      *
-     * Generated from protobuf field <code>optional string spoken_lang = 13;</code>
+     * Generated from protobuf field <code>optional string agent_lang = 13;</code>
      * @param string $var
      * @return $this
      */
-    public function setSpokenLang(string $var)
+    public function setAgentLang(string $var)
     {
         GPBUtil::checkString($var, true);
-        $this->spoken_lang = $var;
-
-        return $this;
-    }
-
-    /**
-     * BCP-47: language being learned (empty = no language-learning profile)
-     *
-     * Generated from protobuf field <code>optional string target_lang = 14;</code>
-     * @return string
-     */
-    public function getTargetLang()
-    {
-        return isset($this->target_lang) ? $this->target_lang : '';
-    }
-
-    public function hasTargetLang()
-    {
-        return isset($this->target_lang);
-    }
-
-    public function clearTargetLang()
-    {
-        unset($this->target_lang);
-    }
-
-    /**
-     * BCP-47: language being learned (empty = no language-learning profile)
-     *
-     * Generated from protobuf field <code>optional string target_lang = 14;</code>
-     * @param string $var
-     * @return $this
-     */
-    public function setTargetLang(string $var)
-    {
-        GPBUtil::checkString($var, true);
-        $this->target_lang = $var;
-
-        return $this;
-    }
-
-    /**
-     * language the agent explains in; empty -> spoken_lang
-     *
-     * Generated from protobuf field <code>optional string instruction_lang = 15;</code>
-     * @return string
-     */
-    public function getInstructionLang()
-    {
-        return isset($this->instruction_lang) ? $this->instruction_lang : '';
-    }
-
-    public function hasInstructionLang()
-    {
-        return isset($this->instruction_lang);
-    }
-
-    public function clearInstructionLang()
-    {
-        unset($this->instruction_lang);
-    }
-
-    /**
-     * language the agent explains in; empty -> spoken_lang
-     *
-     * Generated from protobuf field <code>optional string instruction_lang = 15;</code>
-     * @param string $var
-     * @return $this
-     */
-    public function setInstructionLang(string $var)
-    {
-        GPBUtil::checkString($var, true);
-        $this->instruction_lang = $var;
+        $this->agent_lang = $var;
 
         return $this;
     }
@@ -706,7 +626,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * provider voice id; must be in server allow-list
      *
-     * Generated from protobuf field <code>optional string voice = 16;</code>
+     * Generated from protobuf field <code>optional string voice = 14;</code>
      * @return string
      */
     public function getVoice()
@@ -727,7 +647,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * provider voice id; must be in server allow-list
      *
-     * Generated from protobuf field <code>optional string voice = 16;</code>
+     * Generated from protobuf field <code>optional string voice = 14;</code>
      * @param string $var
      * @return $this
      */
@@ -740,7 +660,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Generated from protobuf field <code>optional float speaking_rate = 17 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>optional float speaking_rate = 15 [(.buf.validate.field) = {</code>
      * @return float
      */
     public function getSpeakingRate()
@@ -759,7 +679,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Generated from protobuf field <code>optional float speaking_rate = 17 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>optional float speaking_rate = 15 [(.buf.validate.field) = {</code>
      * @param float $var
      * @return $this
      */
@@ -773,7 +693,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * workspace & tool capabilities
      *
-     * Generated from protobuf field <code>bool allow_whiteboard_write = 18;</code>
+     * Generated from protobuf field <code>bool allow_whiteboard_write = 16;</code>
      * @return bool
      */
     public function getAllowWhiteboardWrite()
@@ -784,7 +704,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * workspace & tool capabilities
      *
-     * Generated from protobuf field <code>bool allow_whiteboard_write = 18;</code>
+     * Generated from protobuf field <code>bool allow_whiteboard_write = 16;</code>
      * @param bool $var
      * @return $this
      */
@@ -798,7 +718,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * default true
      *
-     * Generated from protobuf field <code>bool allow_vision_capture = 19;</code>
+     * Generated from protobuf field <code>bool allow_vision_capture = 17;</code>
      * @return bool
      */
     public function getAllowVisionCapture()
@@ -809,7 +729,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * default true
      *
-     * Generated from protobuf field <code>bool allow_vision_capture = 19;</code>
+     * Generated from protobuf field <code>bool allow_vision_capture = 17;</code>
      * @param bool $var
      * @return $this
      */
@@ -823,7 +743,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * default 1200, max 5000
      *
-     * Generated from protobuf field <code>uint32 vision_debounce_ms = 20;</code>
+     * Generated from protobuf field <code>uint32 vision_debounce_ms = 18;</code>
      * @return int
      */
     public function getVisionDebounceMs()
@@ -834,7 +754,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * default 1200, max 5000
      *
-     * Generated from protobuf field <code>uint32 vision_debounce_ms = 20;</code>
+     * Generated from protobuf field <code>uint32 vision_debounce_ms = 18;</code>
      * @param int $var
      * @return $this
      */
@@ -849,7 +769,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * default 1024, range 512..1600
      *
-     * Generated from protobuf field <code>uint32 vision_max_edge_px = 21;</code>
+     * Generated from protobuf field <code>uint32 vision_max_edge_px = 19;</code>
      * @return int
      */
     public function getVisionMaxEdgePx()
@@ -860,7 +780,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * default 1024, range 512..1600
      *
-     * Generated from protobuf field <code>uint32 vision_max_edge_px = 21;</code>
+     * Generated from protobuf field <code>uint32 vision_max_edge_px = 19;</code>
      * @param int $var
      * @return $this
      */
@@ -875,7 +795,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * default true
      *
-     * Generated from protobuf field <code>bool allow_polls = 22;</code>
+     * Generated from protobuf field <code>bool allow_polls = 20;</code>
      * @return bool
      */
     public function getAllowPolls()
@@ -886,7 +806,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * default true
      *
-     * Generated from protobuf field <code>bool allow_polls = 22;</code>
+     * Generated from protobuf field <code>bool allow_polls = 20;</code>
      * @param bool $var
      * @return $this
      */
@@ -900,7 +820,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * default true
      *
-     * Generated from protobuf field <code>bool allow_chat_message = 23;</code>
+     * Generated from protobuf field <code>bool allow_chat_message = 21;</code>
      * @return bool
      */
     public function getAllowChatMessage()
@@ -911,7 +831,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * default true
      *
-     * Generated from protobuf field <code>bool allow_chat_message = 23;</code>
+     * Generated from protobuf field <code>bool allow_chat_message = 21;</code>
      * @param bool $var
      * @return $this
      */
@@ -925,7 +845,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * default true
      *
-     * Generated from protobuf field <code>bool allow_notepad_write = 24;</code>
+     * Generated from protobuf field <code>bool allow_notepad_write = 22;</code>
      * @return bool
      */
     public function getAllowNotepadWrite()
@@ -936,7 +856,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * default true
      *
-     * Generated from protobuf field <code>bool allow_notepad_write = 24;</code>
+     * Generated from protobuf field <code>bool allow_notepad_write = 22;</code>
      * @param bool $var
      * @return $this
      */
@@ -950,7 +870,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * external knowledge & external MCP servers
      *
-     * Generated from protobuf field <code>bool allow_web_fetch = 25;</code>
+     * Generated from protobuf field <code>bool allow_web_fetch = 23;</code>
      * @return bool
      */
     public function getAllowWebFetch()
@@ -961,7 +881,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * external knowledge & external MCP servers
      *
-     * Generated from protobuf field <code>bool allow_web_fetch = 25;</code>
+     * Generated from protobuf field <code>bool allow_web_fetch = 23;</code>
      * @param bool $var
      * @return $this
      */
@@ -973,7 +893,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Generated from protobuf field <code>repeated string allowed_knowledge_urls = 26 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>repeated string allowed_knowledge_urls = 24 [(.buf.validate.field) = {</code>
      * @return RepeatedField<string>
      */
     public function getAllowedKnowledgeUrls()
@@ -982,7 +902,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Generated from protobuf field <code>repeated string allowed_knowledge_urls = 26 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>repeated string allowed_knowledge_urls = 24 [(.buf.validate.field) = {</code>
      * @param string[] $var
      * @return $this
      */
@@ -995,9 +915,9 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * default 3600, range 60..86400
+     * default 86400, minimum 60, longer values are allowed
      *
-     * Generated from protobuf field <code>uint32 knowledge_cache_ttl_seconds = 27;</code>
+     * Generated from protobuf field <code>uint32 knowledge_cache_ttl_seconds = 25;</code>
      * @return int
      */
     public function getKnowledgeCacheTtlSeconds()
@@ -1006,9 +926,9 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * default 3600, range 60..86400
+     * default 86400, minimum 60, longer values are allowed
      *
-     * Generated from protobuf field <code>uint32 knowledge_cache_ttl_seconds = 27;</code>
+     * Generated from protobuf field <code>uint32 knowledge_cache_ttl_seconds = 25;</code>
      * @param int $var
      * @return $this
      */
@@ -1021,7 +941,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Generated from protobuf field <code>map<string, .plugnmeet.ExternalMCPServerConfig> mcp_servers = 28 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>map<string, .plugnmeet.ExternalMCPServerConfig> mcp_servers = 26 [(.buf.validate.field) = {</code>
      * @return \Google\Protobuf\Internal\MapField
      */
     public function getMcpServers()
@@ -1030,7 +950,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Generated from protobuf field <code>map<string, .plugnmeet.ExternalMCPServerConfig> mcp_servers = 28 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>map<string, .plugnmeet.ExternalMCPServerConfig> mcp_servers = 26 [(.buf.validate.field) = {</code>
      * @param array|\Google\Protobuf\Internal\MapField $var
      * @return $this
      */
@@ -1045,7 +965,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * cost & duration caps
      *
-     * Generated from protobuf field <code>uint32 max_session_seconds = 29 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>uint32 max_session_seconds = 27 [(.buf.validate.field) = {</code>
      * @return int
      */
     public function getMaxSessionSeconds()
@@ -1056,7 +976,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * cost & duration caps
      *
-     * Generated from protobuf field <code>uint32 max_session_seconds = 29 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>uint32 max_session_seconds = 27 [(.buf.validate.field) = {</code>
      * @param int $var
      * @return $this
      */
@@ -1071,7 +991,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * 0 = server default
      *
-     * Generated from protobuf field <code>uint32 max_audio_minutes = 30 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>uint32 max_audio_minutes = 28 [(.buf.validate.field) = {</code>
      * @return int
      */
     public function getMaxAudioMinutes()
@@ -1082,7 +1002,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * 0 = server default
      *
-     * Generated from protobuf field <code>uint32 max_audio_minutes = 30 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>uint32 max_audio_minutes = 28 [(.buf.validate.field) = {</code>
      * @param int $var
      * @return $this
      */
@@ -1098,7 +1018,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
      * Optional host-supplied provider credentials and endpoint overrides.
      * Accepted on room creation and stripped before metadata is published.
      *
-     * Generated from protobuf field <code>optional .plugnmeet.InsightsAIAgentCustomProvider custom_provider = 31;</code>
+     * Generated from protobuf field <code>optional .plugnmeet.InsightsAIAgentCustomProvider custom_provider = 29;</code>
      * @return \Mynaparrot\PlugnmeetProto\InsightsAIAgentCustomProvider|null
      */
     public function getCustomProvider()
@@ -1120,7 +1040,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
      * Optional host-supplied provider credentials and endpoint overrides.
      * Accepted on room creation and stripped before metadata is published.
      *
-     * Generated from protobuf field <code>optional .plugnmeet.InsightsAIAgentCustomProvider custom_provider = 31;</code>
+     * Generated from protobuf field <code>optional .plugnmeet.InsightsAIAgentCustomProvider custom_provider = 29;</code>
      * @param \Mynaparrot\PlugnmeetProto\InsightsAIAgentCustomProvider $var
      * @return $this
      */
@@ -1134,7 +1054,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * all internal usage fields (host may not set)
      *
-     * Generated from protobuf field <code>bool is_enabled = 32 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>bool is_enabled = 30 [(.buf.validate.field) = {</code>
      * @return bool
      */
     public function getIsEnabled()
@@ -1145,7 +1065,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     /**
      * all internal usage fields (host may not set)
      *
-     * Generated from protobuf field <code>bool is_enabled = 32 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>bool is_enabled = 30 [(.buf.validate.field) = {</code>
      * @param bool $var
      * @return $this
      */
@@ -1157,7 +1077,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Generated from protobuf field <code>optional string active_session_id = 33 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>optional string active_session_id = 31 [(.buf.validate.field) = {</code>
      * @return string
      */
     public function getActiveSessionId()
@@ -1176,7 +1096,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Generated from protobuf field <code>optional string active_session_id = 33 [(.buf.validate.field) = {</code>
+     * Generated from protobuf field <code>optional string active_session_id = 31 [(.buf.validate.field) = {</code>
      * @param string $var
      * @return $this
      */
