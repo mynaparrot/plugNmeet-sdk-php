@@ -31,7 +31,7 @@
     "ramsey/uuid": "4.10.0",
     "firebase/php-jwt": "7.3.1",
     "guzzlehttp/guzzle": "7.19.1",
-    "google/protobuf": "5.37.0"
+    "google/protobuf": "5.37.1"
   },
   "require-dev": {
     "overtrue/phplint": "9.8.4",
