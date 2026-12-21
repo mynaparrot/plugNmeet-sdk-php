@@ -21,7 +21,7 @@ use Google\Protobuf\RepeatedField;
 class InsightsAIAgentCustomProvider extends \Google\Protobuf\Internal\Message
 {
     /**
-     * Provider type: "google" or "openai".
+     * AI-agent provider type.
      *
      * Generated from protobuf field <code>string provider = 1 [(.buf.validate.field) = {</code>
      */
@@ -68,7 +68,7 @@ class InsightsAIAgentCustomProvider extends \Google\Protobuf\Internal\Message
      *     Optional. Data for populating the Message object.
      *
      *     @type string $provider
-     *           Provider type: "google" or "openai".
+     *           AI-agent provider type.
      *     @type string $api_key
      *           Secret API key for the provider.
      *     @type string $endpoint
@@ -90,7 +90,7 @@ class InsightsAIAgentCustomProvider extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Provider type: "google" or "openai".
+     * AI-agent provider type.
      *
      * Generated from protobuf field <code>string provider = 1 [(.buf.validate.field) = {</code>
      * @return string
@@ -101,7 +101,7 @@ class InsightsAIAgentCustomProvider extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * Provider type: "google" or "openai".
+     * AI-agent provider type.
      *
      * Generated from protobuf field <code>string provider = 1 [(.buf.validate.field) = {</code>
      * @param string $var

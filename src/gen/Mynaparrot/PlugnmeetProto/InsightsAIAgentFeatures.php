@@ -125,7 +125,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
      */
     protected $allow_polls = false;
     /**
-     * default true
+     * allow to communicate with agent through AI Chat box
      *
      * Generated from protobuf field <code>bool allow_chat_message = 21;</code>
      */
@@ -229,7 +229,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
      *     @type bool $allow_polls
      *           default true
      *     @type bool $allow_chat_message
-     *           default true
+     *           allow to communicate with agent through AI Chat box
      *     @type bool $allow_notepad_write
      *           default true
      *     @type bool $allow_web_fetch
@@ -818,7 +818,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * default true
+     * allow to communicate with agent through AI Chat box
      *
      * Generated from protobuf field <code>bool allow_chat_message = 21;</code>
      * @return bool
@@ -829,7 +829,7 @@ class InsightsAIAgentFeatures extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * default true
+     * allow to communicate with agent through AI Chat box
      *
      * Generated from protobuf field <code>bool allow_chat_message = 21;</code>
      * @param bool $var

@@ -69,12 +69,17 @@ if (!$res->getStatus()) {
 
 $jsFiles = $res->getJsFiles();
 $cssFiles = $res->getCssFiles();
-$assetsPath = $config->plugnmeet_server_url . "/assets";
 
 if (empty($jsFiles) || empty($cssFiles)) {
     die("didn't get required files to build interface");
 }
 
+$serverUrl = $config->plugnmeet_server_url;
+if (!empty($res->getServerUrl())) {
+    $serverUrl = $res->getServerUrl();
+}
+
+$assetsPath = $serverUrl . "/assets";
 if (!empty($res->getStaticAssetsPath())) {
     $assetsPath = $res->getStaticAssetsPath();
 }
@@ -105,7 +110,7 @@ foreach ($cssFiles as $file) {
 // https://github.com/mynaparrot/plugNmeet-client/blob/main/src/assets/config_sample.js
 $plugNmeetConfig = array(
     // The URL of your plugNmeet server.
-    'serverUrl' => $config->plugnmeet_server_url,
+    'serverUrl' => $serverUrl,
 
     // This is helpful for external plugin development where images or other files are located
     // in another place.
