@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.3.1](https://github.com/mynaparrot/plugNmeet-sdk-php/compare/v2.3.0...v2.3.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* fixed example ([6079301](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/6079301b7da4a12df1211e8e72dcf1a3a4301e70))
+
 ## [2.3.0](https://github.com/mynaparrot/plugNmeet-sdk-php/compare/v2.2.8...v2.3.0) (2026-12-21)
 
 
