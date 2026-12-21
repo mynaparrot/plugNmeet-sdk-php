@@ -20788,12 +20788,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\InsightsAIAgentCustomProvider\u003A\u003AgetProvider\u0028\u0029",
             "name": "getProvider",
-            "summary": "Provider\u0020type\u003A\u0020\u0022google\u0022\u0020or\u0020\u0022openai\u0022.",
+            "summary": "AI\u002Dagent\u0020provider\u0020type.",
             "url": "classes/Mynaparrot-PlugnmeetProto-InsightsAIAgentCustomProvider.html#method_getProvider"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\InsightsAIAgentCustomProvider\u003A\u003AsetProvider\u0028\u0029",
             "name": "setProvider",
-            "summary": "Provider\u0020type\u003A\u0020\u0022google\u0022\u0020or\u0020\u0022openai\u0022.",
+            "summary": "AI\u002Dagent\u0020provider\u0020type.",
             "url": "classes/Mynaparrot-PlugnmeetProto-InsightsAIAgentCustomProvider.html#method_setProvider"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\InsightsAIAgentCustomProvider\u003A\u003AgetApiKey\u0028\u0029",
@@ -20908,7 +20908,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\InsightsAIAgentCustomProvider\u003A\u003A\u0024provider",
             "name": "provider",
-            "summary": "Provider\u0020type\u003A\u0020\u0022google\u0022\u0020or\u0020\u0022openai\u0022.",
+            "summary": "AI\u002Dagent\u0020provider\u0020type.",
             "url": "classes/Mynaparrot-PlugnmeetProto-InsightsAIAgentCustomProvider.html#property_provider"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\InsightsAIAgentCustomProvider\u003A\u003A\u0024api_key",
@@ -21223,12 +21223,12 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\InsightsAIAgentFeatures\u003A\u003AgetAllowChatMessage\u0028\u0029",
             "name": "getAllowChatMessage",
-            "summary": "default\u0020true",
+            "summary": "allow\u0020to\u0020communicate\u0020with\u0020agent\u0020through\u0020AI\u0020Chat\u0020box",
             "url": "classes/Mynaparrot-PlugnmeetProto-InsightsAIAgentFeatures.html#method_getAllowChatMessage"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\InsightsAIAgentFeatures\u003A\u003AsetAllowChatMessage\u0028\u0029",
             "name": "setAllowChatMessage",
-            "summary": "default\u0020true",
+            "summary": "allow\u0020to\u0020communicate\u0020with\u0020agent\u0020through\u0020AI\u0020Chat\u0020box",
             "url": "classes/Mynaparrot-PlugnmeetProto-InsightsAIAgentFeatures.html#method_setAllowChatMessage"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\InsightsAIAgentFeatures\u003A\u003AgetAllowNotepadWrite\u0028\u0029",
@@ -21453,7 +21453,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\InsightsAIAgentFeatures\u003A\u003A\u0024allow_chat_message",
             "name": "allow_chat_message",
-            "summary": "default\u0020true",
+            "summary": "allow\u0020to\u0020communicate\u0020with\u0020agent\u0020through\u0020AI\u0020Chat\u0020box",
             "url": "classes/Mynaparrot-PlugnmeetProto-InsightsAIAgentFeatures.html#property_allow_chat_message"
         },                {
             "fqsen": "\\Mynaparrot\\PlugnmeetProto\\InsightsAIAgentFeatures\u003A\u003A\u0024allow_notepad_write",
