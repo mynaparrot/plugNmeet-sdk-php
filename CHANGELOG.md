@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.3.1](https://github.com/mynaparrot/plugNmeet-sdk-php/compare/v2.3.0...v2.3.1) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency guzzlehttp/guzzle to v7.19.2 ([b9775b2](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/b9775b2a425f44c1c8f641633eedb26114266bbd))
+* **deps:** update dependency guzzlehttp/guzzle to v7.19.2 ([0fe6b5c](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/0fe6b5c90752bdc79b3336e2fcffdf7d7039f8c3))
+* fixed example ([6079301](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/6079301b7da4a12df1211e8e72dcf1a3a4301e70))
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency phpunit/phpunit to v13.5.7 ([a39136e](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/a39136ed3248fee68e76b82c88ceaa84212112c8))
+* **deps:** update dependency phpunit/phpunit to v13.5.7 ([7bee08b](https://github.com/mynaparrot/plugNmeet-sdk-php/commit/7bee08b74a12a56e9ea3bffb147aedecee2747d2))
+
 ## [2.3.0](https://github.com/mynaparrot/plugNmeet-sdk-php/compare/v2.2.8...v2.3.0) (2026-12-21)
 
 
